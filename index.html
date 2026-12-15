@@ -96,6 +96,9 @@
  .annual-shop-context~.yoy-panel .table-scroll table th:first-child{min-width:58px}
  .store-flag{font-size:10px}
 }
+.annual-page .target-gap{display:inline-block;padding:3px 8px;border-radius:6px;font-weight:700;font-variant-numeric:tabular-nums}
+.annual-page .target-gap.shortfall{color:#b72d24;background:#ffe9e5}
+.annual-page .target-gap.reached{color:#08715d;background:#def4ec}
 .top-actions [data-export]{display:inline-flex!important}.topbar strong{color:#006458}@media(max-width:500px){.topbar strong{font-size:16px}.topbar{padding:12px;align-items:center}.topbar p{font-size:11px}}</style></head><body><div id="app"><div style="padding:3em">正在加载云店工作台，请使用支持 JavaScript 的浏览器。</div></div><div id="toast" role="status"></div><script>const lib={};
 lib['core']=(()=>{
 const REGIONS=['巴拉-京津冀直营','巴拉-华中直营','巴拉-深圳直营','巴拉-广州直营','巴拉-川渝直营','巴拉-长春子公司','巴拉-西北直营','巴拉-上海子公司'];
@@ -473,7 +476,8 @@ function annualReport(state,through=11,region='all',storeKey=''){
  return withStores({rows,combined,monthly,period,count,dec,region,comparable},state,storeKey);
 }
 const cols=['区域','年度目标','累计增量','年度达成率','距目标差额','同期增量','增量同比',...names.slice(1).flatMap(n=>[n,'同期'+n,n+'同比',n+'占比'])];
-const regionValues=(r,fmt,pct,diff)=>[r.label,fmt(r.target),fmt(r.cur[0]),pct(ratio(r.cur[0],r.target)),fmt(r.target-r.cur[0]),fmt(r.prev?.[0]),diff(r.cur[0],r.prev?.[0]),...[1,2,3].flatMap(j=>[fmt(r.cur[j]),fmt(r.prev?.[j]),diff(r.cur[j],r.prev?.[j]),pct(ratio(r.cur[j],r.cur[0]))])];
+const targetGap=v=>'<span class="target-gap '+(v>0?'shortfall':'reached')+'" title="'+(v>0?'未达标':v<0?'已超额':'已达标')+'">'+amount(v)+'</span>';
+const regionValues=(r,fmt,pct,diff,fmtGap=fmt)=>[r.label,fmt(r.target),fmt(r.cur[0]),pct(ratio(r.cur[0],r.target)),fmtGap(r.target-r.cur[0]),fmt(r.prev?.[0]),diff(r.cur[0],r.prev?.[0]),...[1,2,3].flatMap(j=>[fmt(r.cur[j]),fmt(r.prev?.[j]),diff(r.cur[j],r.prev?.[j]),pct(ratio(r.cur[j],r.cur[0]))])];
 const tableHead=labels=>'<thead><tr>'+labels.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead>';
 const tableRow=(cells,cls='')=>'<tr class="'+cls+'"><th scope="row">'+cells[0]+'</th>'+cells.slice(1).map(x=>'<td>'+x+'</td>').join('')+'</tr>';
 const option=(v,text,selected)=>'<option value="'+v+'"'+(selected?' selected':'')+'>'+text+'</option>';
@@ -546,7 +550,7 @@ function renderAnnual(report,card,metric=0,month=0){
  ${!dec.available&&dec.day?'<p class="annual-alert">12月记录缺少部分日期，补齐后可查看含12月的累计业绩。</p>':''}
  <section class="panel yoy-panel" id="monthly-yoy">${monthlyPanel(report,metric,month)}</section>
  ${report.store?'':`<section class="panel"><div class="panel-head"><div><h2>区域年度完成情况</h2><p>距目标差额为负表示已超额。向右滑动查看分项同比和占比。</p></div></div>
- <div class="table-scroll"><table>${tableHead(cols)}<tbody>${displayed.map(x=>tableRow(regionValues(x,amount,rate,change),x===r?'total':'')).join('')}</tbody></table></div>
+ <div class="table-scroll"><table>${tableHead(cols)}<tbody>${displayed.map(x=>tableRow(regionValues(x,amount,rate,change,targetGap),x===r?'total':'')).join('')}</tbody></table></div>
  <p class="annual-note">各分项占比按累计增量计算。同一笔明细可能命中多个分项，累计增量只计一次。</p></section>`}
  <p class="annual-note">年度目标与 1—11 月业绩来自当前报表。${count===12?'12月取自工作台订单，按相同截止日对比。':'当前未计入12月。'}</p></div>`;
 }
