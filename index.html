@@ -1,0 +1,671 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'"><title>云店工作台 · 试运行</title><style>:root{font-family:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#172d38;background:#f1f6f8;font-size:16px;font-synthesis:none;--teal:#087d70;--muted:#778991;--line:#e7edef}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #45baac;outline-offset:3px}svg{width:22px;height:22px;flex-shrink:0}button{display:inline-flex;align-items:center;justify-content:center;gap:8px}p{line-height:1.65;margin:8px 0}h1,h2{margin:0;letter-spacing:-.03em}h1{font-size:30px;line-height:1.3}h2{font-size:19px}small{font-size:13px}.muted,.subtle-note{color:var(--muted)}.sidebar{position:fixed;inset:0 auto 0 0;width:232px;background:linear-gradient(160deg,#075c55,#034741 70%);color:#e4f5f1;z-index:10;display:flex;flex-direction:column}.brand{display:flex;gap:12px;align-items:center;padding:32px 23px 38px;border-bottom:1px solid #ffffff13}.brand-mark{width:43px;height:43px;display:grid;place-items:center;background:#ffffff18;border:1px solid #ffffff20;border-radius:13px}.brand strong{font-size:21px;display:block;letter-spacing:.02em}.brand small{display:block;margin-top:6px;font-size:12px;color:#a5cbc3}.nav-caption{font-size:13px;color:#86b5ab;padding:26px 26px 14px}.sidebar nav{padding:0 14px}.nav-item{justify-content:flex-start;width:100%;border:0;background:none;border-radius:9px;color:#c7e3dd;padding:14px 16px;margin:4px 0;position:relative;font-size:16px;gap:14px}.nav-item:hover{background:#ffffff0d}.nav-item.active{color:#fff;background:#ffffff1c;font-weight:600}.nav-item.active:before{content:"";position:absolute;left:0;width:3px;height:24px;border-radius:4px;background:#6cddd0}.sidebar-bottom{margin-top:auto;padding:24px;color:#a5c9c2}.small-brand{font-size:15px;font-weight:800;letter-spacing:.15em;color:#d8f1eb}.sidebar-bottom p{font-size:12px}.local-status{border-top:1px solid #ffffff20;padding-top:18px;margin-top:22px;display:flex;align-items:center;gap:7px;font-size:12px}.local-status svg{width:16px}.workspace{margin-left:232px}.topbar{padding:22px 36px;display:flex;align-items:center;justify-content:space-between;background:#ffffffce;border-bottom:1px solid #e2ecee}.topbar strong{font-size:22px}.topbar p{font-size:14px;color:var(--muted);margin:5px 0 0}.top-actions{display:flex;gap:12px}.button{border:1px solid #dae4e6;color:#314b55;background:#fff;border-radius:8px;padding:10px 16px;font-size:14px;font-weight:600;white-space:nowrap;box-shadow:0 2px 2px #233b5003}.button:hover{background:#f2f8f6;border-color:#a9c7bf}.button.primary{background:#075e55;color:#fff;border-color:#075e55;box-shadow:0 5px 12px #075e5515}.button.primary:hover{background:#08766b}.button svg{width:18px;height:18px}main{padding:30px 36px;max-width:1810px;margin:auto}.page-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.eyebrow{font-size:12px;color:#7c949b;display:block;margin-bottom:9px;letter-spacing:.04em}.page-heading p{font-size:14px;color:#6b818a}.asof{display:flex;gap:13px;align-items:center;background:#e3efeb;border:1px solid #d3e4de;padding:10px 17px;border-radius:9px;color:#17675b}.asof span{display:block;font-size:12px;margin-bottom:2px}.asof strong{font-size:16px;letter-spacing:.02em}.filters{padding:15px 20px;display:flex;align-items:center;flex-wrap:wrap;gap:18px;background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:22px}.filters label{font-size:13px;color:#6d828a;display:flex;gap:10px;align-items:center}.filters input,.filters select{border:1px solid #dfe7e9;border-radius:6px;padding:8px 12px;color:#29444e;background:#fff;font-size:14px;min-height:36px}select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23536c73'%3E%3Cpath d='m6 8 4 4 4-4'/%3E%3C/svg%3E")!important;background-size:18px!important;background-repeat:no-repeat!important;background-position:right 8px center!important;padding-right:30px!important}.period-note{font-size:13px;color:#87979e;margin-left:auto}.metrics-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px;margin-bottom:24px}.metric{background:#fff;border:1px solid #e5edef;border-radius:12px;padding:20px 22px;box-shadow:0 4px 16px #36546204}.metric-top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#59717a}.metric-top i{display:grid;place-items:center;width:34px;height:34px;background:#f2f7f6;border-radius:9px;color:#94b8ae}.metric-value{font-size:32px;font-weight:750;letter-spacing:-.03em;margin:12px 0 9px;line-height:1.2;font-variant-numeric:tabular-nums}.metric-value small{font-size:14px;font-weight:400;margin-left:7px;color:#72858d}.metric-note{font-size:12px;color:#8a999f;line-height:1.6;white-space:nowrap}.metric-note .delta{font-size:12px}.teal .metric-value{color:#087b6c}.blue .metric-value{color:#346a94}.amber .metric-value{color:#b77d29}.violet .metric-value{color:#7b66a9}.red .metric-value{color:#bb6053}.teal .metric-top i{background:#e9f5f1;color:#2e9b85}.blue .metric-top i{background:#eef4fa;color:#7097b6}.amber .metric-top i{background:#fcf5e9;color:#c7a362}.violet .metric-top i{background:#f3effa;color:#9a83c2}.two-columns{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(320px,1fr);gap:22px;margin-bottom:24px}.panel{background:#fff;border:1px solid #e3ecee;border-radius:12px;margin-bottom:24px;overflow:hidden;box-shadow:0 3px 15px #24435403}.two-columns>.panel{margin-bottom:0}.panel-head{padding:23px 24px 19px;display:flex;justify-content:space-between;align-items:center;gap:10px}.panel-head h2:before{content:"";display:inline-block;width:4px;height:17px;background:#197f70;border-radius:3px;margin-right:10px;vertical-align:-2px}.panel-head p{font-size:13px;color:#8a9a9f;margin:6px 0 0 14px}.text-button{border:0;color:#317e71;background:none;font-size:14px;padding:7px}.text-button:hover{background:#eff7f4;border-radius:5px}.rank-list{padding:0 24px 19px}.rank-row{display:grid;grid-template-columns:22px 110px minmax(40px,1fr) 98px 66px;gap:10px;width:100%;padding:12px 0;border:0;background:transparent;text-align:left;border-bottom:1px solid #f0f4f5;color:#2f4a53;font-size:14px}.rank-row:last-child{border:0}.rank-row:hover{background:#f5faf8}.rank-index{font-size:13px;color:#9babb1}.rank-index.top{font-weight:700;color:#1f8d79}.rank-row strong{font-variant-numeric:tabular-nums;text-align:right;font-size:15px}.rank-row small{font-weight:400;margin-left:4px;color:#86999f}.rank-track{height:7px;background:#f0f5f4;border-radius:9px;overflow:hidden}.rank-track i{display:block;height:100%;background:linear-gradient(90deg,#48af9c,#0f8472);border-radius:9px}.delta{font-size:14px;font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}.delta.positive{color:#16836c}.delta.negative{color:#be6858}.rank-row>.delta{text-align:right}.progress-panel{padding-bottom:20px}.big-progress{padding:1px 27px 20px;display:flex;align-items:baseline;gap:13px}.big-progress strong{font-size:45px;color:#08695d;letter-spacing:-.04em}.big-progress span{font-size:13px;color:#84969c}.goal-track{height:11px;background:#eaf1f1;border-radius:8px;margin:0 27px;position:relative}.goal-track i{display:block;height:100%;background:#0b8a77;border-radius:8px}.goal-track b{position:absolute;height:23px;width:2px;background:#bd9b66;top:-6px}.progress-key{padding:14px 27px;font-size:12px;color:#789088;display:flex;justify-content:space-between}.progress-message{margin:6px 27px 15px;background:#fbf5eb;color:#a77c3b;padding:12px;border-radius:7px;font-size:14px}.progress-panel dl{margin:0 27px}.progress-panel dl div{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid #eef3f4;font-size:14px}.progress-panel dt{color:#7c8e95}.progress-panel dd{margin:0;font-weight:600}.subtle-note{font-size:12px;line-height:1.7}.progress-panel .subtle-note{padding:15px 27px 0}.chart-legend{display:flex;gap:22px;padding:0 26px;align-items:center;font-size:13px;color:#6c8189}.chart-legend span{display:flex;align-items:center;gap:7px}.chart-legend .muted{margin-left:auto}.legend-dot{width:9px;height:9px;background:#087e72;border-radius:50%}.legend-dot.prior{background:#a6b7c1}.line-chart{display:block;width:100%;height:auto;max-height:330px;padding:10px 18px 10px}.footnote{font-size:12px;color:#899aa1;margin:0 0 20px}.inset{padding:0 24px 20px}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:17px 18px;border-bottom:1px solid #e9f0f2}thead th{background:#f1f6f6;color:#647b84;font-size:13px;font-weight:500}th:first-child{position:sticky;left:0;background:#fff;z-index:1;text-align:left;font-weight:500;border-right:1px solid #e8efef;min-width:150px}thead th:first-child{background:#f1f6f6;z-index:2}.total td,.total th:first-child{background:#edf5f1;font-weight:700}tbody tr:hover td,tbody tr:hover th:first-child{background:#f6faf8}.daily-table th:first-child{width:24%}.upload-panel{text-align:center;padding:35px 24px}.upload-art{margin:0 auto 15px;width:64px;height:64px;background:#edf6f2;border:1px dashed #99c9bb;border-radius:18px;display:grid;place-items:center;color:#3b947f}.upload-art svg{width:29px;height:29px}.upload-panel>p{color:#789198;font-size:14px;margin:12px 0 24px}.import-guidance{max-width:740px;text-align:left;margin:28px auto 0;padding:18px 23px;background:#f6f9f9;border-radius:8px;color:#6d828a;font-size:14px}.import-guidance strong{color:#315a56}.data-list{padding:0 24px}.data-list>div{display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid #edf2f2;font-size:14px}.data-list small{display:block;color:#8b9ca3;margin-top:6px}.data-list+.inset{padding-top:22px}.backup-actions{display:flex;gap:13px;flex-wrap:wrap;padding:3px 24px 20px}.target-fields{padding:0 24px 20px}.target-fields>label{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #eef2f3;font-size:14px}.target-fields input{width:115px;border:1px solid #dce6e6;border-radius:6px;padding:9px 12px;text-align:right;color:#254a42;background:#fffdf6}.target-fields span{color:#8b9da2}.rules dl{margin:0;padding:0 26px 24px}.rules dt{font-weight:600;color:#2b5b52;font-size:14px;margin-top:16px}.rules dd{margin:7px 0 0;color:#6d828a;line-height:1.8;font-size:14px}footer{padding:10px 36px 25px;color:#9aabb1;font-size:12px;display:flex;justify-content:space-between;gap:15px}#toast{position:fixed;bottom:30px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;transition:.2s;background:#123e36;color:white;padding:14px 22px;border-radius:9px;box-shadow:0 8px 30px #002d3320;z-index:100;max-width:85vw;font-size:14px}#toast.visible{transform:translate(-50%,0);opacity:1}.loading{padding:60px;text-align:center;color:#52766a}dialog{border:1px solid #dfe9e8;border-radius:16px;max-width:620px;width:calc(100% - 32px);padding:28px;color:#36545b;box-shadow:0 20px 80px #002e4530}dialog::backdrop{background:#18343266;backdrop-filter:blur(3px)}dialog p{font-size:14px;color:#6e858b;margin:15px 0}.dialog-head{display:flex;justify-content:space-between;align-items:center}.close{background:none;border:0;font-size:28px;color:#8a9a9f}.review-numbers{display:flex;gap:50px;background:#f1f7f4;padding:22px;margin:20px 0;border-radius:8px}.review-numbers strong{display:block;font-size:29px;color:#0a7561}.review-numbers span{font-size:13px}.warning{padding:14px;background:#fff1e7;border-radius:7px;font-size:14px;line-height:1.7;color:#a26535}.warning.neutral{background:#f1f5f6;color:#6b818a;margin-top:12px}.dialog-actions{display:flex;justify-content:flex-end;gap:12px;margin-top:25px}@media(min-width:1600px){.metric-value{font-size:38px}.metric{padding:23px 26px}.rank-row{padding:14px 0}.panel-head{padding-top:26px}}@media(max-width:1200px){.sidebar{width:200px}.workspace{margin-left:200px}.brand{padding-left:16px;padding-right:10px}.brand strong{font-size:19px}main{padding:25px}.topbar{padding:20px 25px}.metrics-grid{gap:12px}.metric{padding:16px}.metric-value{font-size:28px}.metric-note{font-size:11px;white-space:normal}.two-columns{grid-template-columns:minmax(0,1.5fr) minmax(290px,1fr)}.rank-row{grid-template-columns:18px 95px 1fr 80px 55px;gap:7px}.rank-label{font-size:13px}.rank-list{padding:0 18px 15px}.period-note{width:100%;margin:0}.filters{gap:12px}}@media(max-width:950px){.two-columns{grid-template-columns:1fr}.metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sidebar{width:184px}.workspace{margin-left:184px}.brand-mark{display:none}.asof{display:none}.page-heading p{max-width:90%}.topbar{align-items:flex-start;gap:10px}.topbar strong{font-size:20px}.top-actions .button{font-size:12px;padding:9px}.top-actions svg{display:none}}@media(max-width:650px){.sidebar{position:sticky;inset:0 0 auto;width:100%;height:auto}.brand{padding:14px 18px;border:0}.brand strong{font-size:19px}.brand small{display:none}.brand-mark{display:grid;width:30px;height:30px;border-radius:7px}.brand-mark svg{width:17px}.nav-caption,.sidebar-bottom{display:none}.sidebar nav{display:flex;padding:0 8px 6px}.nav-item{padding:10px 5px;margin:0;justify-content:center;gap:0;font-size:13px;border-radius:6px}.nav-item svg{display:none}.nav-item.active:before{display:none}.workspace{margin:0}.topbar{padding:18px;align-items:center}.topbar p{font-size:12px}.top-actions .button:first-child{display:none}main{padding:22px 16px}.page-heading{margin-bottom:18px}h1{font-size:27px}.eyebrow{display:none}.filters{padding:13px;gap:10px}.filters label{width:100%;justify-content:space-between;font-size:13px}.filters input,.filters select{width:66%}.period-note{font-size:12px}.metrics-grid{gap:10px}.metric{padding:15px}.metric-top{font-size:13px}.metric-top i{width:25px;height:25px}.metric-top svg{width:16px}.metric-value{font-size:28px;margin:12px 0}.metric-note{font-size:12px}.rank-row{grid-template-columns:17px 95px 1fr 75px;gap:7px}.rank-row>.delta{display:none}.rank-row strong{font-size:14px}.panel-head{padding:20px 18px}.panel-head h2{font-size:18px}.line-chart{padding:8px 3px;height:210px}.chart-legend{padding:0 18px;gap:12px;font-size:12px}.chart-legend .muted{display:none}footer{padding:0 18px 22px;display:block;line-height:1.8}footer span{display:block}.table-scroll th,.table-scroll td{padding:15px 13px}.page-heading p{font-size:13px}.import-guidance{padding:17px}.target-fields{padding:0 18px 20px}}
+:root{color-scheme:light}.filters label,.period-note,thead th,.metric-top,.target-fields>label{font-size:14px}.product-notice{display:flex;gap:14px;align-items:flex-start;margin:0 0 22px;padding:15px 18px;border:1px solid #d8e8e1;background:#eaf4ef;border-radius:9px;font-size:14px;color:#4e7266;line-height:1.7}.product-notice strong{white-space:nowrap;color:#156e5b}.category-list{padding:0 24px 24px}.category-row{display:grid;grid-template-columns:110px minmax(35px,1fr) 100px 55px;gap:13px;align-items:center;padding:12px 0;font-size:14px}.category-row strong{text-align:right;font-size:14px}.category-row small{text-align:right;color:#81958c}.category-bar{height:9px;background:#eef4f1;border-radius:8px;overflow:hidden}.category-bar i{height:100%;display:block;background:linear-gradient(90deg,#70b7a1,#138570);border-radius:8px}.product-types{padding:0 26px 12px}.product-types>div{padding:18px 0;border-bottom:1px solid #edf2ef}.product-types>div>span{font-size:15px;color:#54766a}.product-types strong{float:right;font-size:24px;color:#116c59;font-variant-numeric:tabular-nums}.product-types strong small{font-size:13px;font-weight:400;color:#85998f}.product-types p{color:#8a9c94;font-size:13px;clear:both;padding-top:4px}.panel-head select,.panel-head input{border:1px solid #dce7e3;border-radius:6px;padding:9px 12px;background:#fff;color:#416b5d;font-size:14px}.panel-head form{display:flex;gap:8px}.panel-head form input{width:180px}@media(max-width:650px){.product-notice{display:block}.product-notice strong{display:block;margin-bottom:5px}.category-row{grid-template-columns:65px 1fr 85px 42px;gap:8px}.category-list{padding-left:18px;padding-right:18px}.panel-head:has(form){flex-wrap:wrap}.panel-head form{width:100%}.panel-head form input{flex:1;min-width:0}.nav-item{font-size:12px}}
+.store-toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 24px 20px;flex-wrap:wrap}.store-toolbar form{display:flex;gap:8px;flex-wrap:wrap}.store-toolbar input{font:inherit;font-size:14px;padding:10px 12px;width:240px;max-width:100%;border:1px solid #dce7e3;border-radius:7px}.store-toolbar>span{font-size:14px;color:#6d828a}.store-table-scroll{max-height:610px}.store-table-scroll thead th{position:sticky;top:0;z-index:3}.store-table-scroll thead th:first-child{z-index:4}.store-table-scroll th:first-child{min-width:250px;max-width:380px;white-space:normal;line-height:1.6}.store-table-scroll th small{display:block;color:#7c9098;font-size:13px;font-weight:400}.store-note{margin:18px 0 0;font-size:13px;line-height:1.8}.store-empty{text-align:center;padding:32px}.store-panel .panel-head{flex-wrap:wrap}@media(max-width:650px){.store-toolbar{padding:0 18px 18px}.store-toolbar input{width:200px}.store-table-scroll th:first-child{min-width:180px;max-width:210px}.store-panel .panel-head p{margin-left:0}.store-table-scroll{max-height:550px}}
+.access-gate{min-height:100vh;max-width:none;background:radial-gradient(ellipse at top left,#c9e8df,#eff6f7 60%);padding:54px 24px}.access-brand{font-size:18px;font-weight:750;letter-spacing:.08em;color:#086459;max-width:540px;margin:0 auto 28px}.access-card{max-width:540px;margin:auto;background:#fff;border:1px solid #dae9e4;border-radius:18px;padding:34px;box-shadow:0 18px 60px #214e4410}.access-card h1{font-size:28px}.access-card>p{color:#668078;font-size:16px;margin:16px 0 25px}.access-account{font-size:14px;overflow-wrap:anywhere;background:#eef6f2;border-radius:7px;padding:12px;margin:22px 0}.access-card form label,.publish-label{display:block;font-size:15px;color:#3b6057;margin:17px 0}.access-card input,.access-card textarea,.publish-label input{display:block;width:100%;font:inherit;border:1px solid #cfdfda;border-radius:7px;padding:12px;margin-top:9px}.access-card .button{text-decoration:none;padding:12px 18px;font-size:16px}.access-card .text-button{display:inline-block;text-decoration:none}.access-error{color:#b24d3d!important;font-size:14px!important;min-height:1em}.access-footer{max-width:540px;margin:24px auto;color:#6f8b81;font-size:14px}.approval-card{display:flex;justify-content:space-between;gap:20px;padding:22px 0;border-bottom:1px solid #e4eeea}.approval-card strong{font-size:17px}.approval-card p{font-size:14px;color:#668078;overflow-wrap:anywhere}.approval-card small{color:#879c93}.approval-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.access-badge{margin-left:12px;font-size:13px;padding:4px 9px;border-radius:5px;background:#f0f3f4;color:#697e76}.access-badge.pending{background:#fff0d4;color:#a47924}.access-badge.approved{background:#ddf3e9;color:#087862}.access-empty{padding:25px 0;color:#7b8f88;line-height:1.8}.share-url{font:inherit;padding:11px;border:1px solid #d7e4df;border-radius:7px;width:min(100%,620px);margin:0 12px 12px 0;font-size:14px}.shared-status{font-size:13px;color:#718c82}.shared-status a{color:#176b5a}.request-note{white-space:pre-wrap}.sidebar nav{overflow:auto}@media(max-width:650px){.access-gate{padding:35px 17px}.access-card{padding:25px 20px}.approval-card{flex-direction:column;gap:10px}.nav-item{flex:1;white-space:nowrap;min-width:70px}.sidebar nav{justify-content:flex-start}.access-card h1{font-size:25px}.top-actions .button{font-size:13px}}
+.product-share-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-bottom:24px}.product-share-grid>.panel{margin-bottom:0}.share-panel .panel-head{align-items:flex-start;flex-wrap:wrap}.share-leader{margin:0 24px 20px;padding:17px 20px;border-radius:10px;background:#edf6f2;display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}.share-leader>span{font-size:15px;color:#376f60}.share-leader>strong{font-size:30px;color:#087b6c;font-variant-numeric:tabular-nums}.share-leader>small{width:100%;font-size:13px;color:#6f8c80}.share-table-scroll{max-height:510px}.share-table-scroll th,.share-table-scroll td{padding:14px 16px}.share-table-scroll th:first-child{min-width:95px}.share-table-scroll thead th{position:sticky;top:0;z-index:2}.share-table-scroll thead th:first-child{z-index:3}.share-cell{display:flex;align-items:center;justify-content:flex-end;gap:10px}.share-track{width:65px;height:7px;border-radius:6px;background:#e9f1ee;overflow:hidden}.share-track i{display:block;height:100%;background:#2a9c83;border-radius:6px}.share-cell strong{min-width:66px;font-size:14px;font-weight:500}.share-footnote{padding-top:16px;margin-bottom:0;line-height:1.8}.product-share-grid .total td{font-weight:650}@media(max-width:1200px){.product-share-grid{grid-template-columns:1fr}}@media(max-width:650px){.share-leader{margin-left:18px;margin-right:18px}.share-table-scroll th,.share-table-scroll td{padding:13px 11px}.share-track{width:36px}.share-cell{gap:7px}.share-table-scroll th:first-child{min-width:83px}}
+
+/* Annual performance */
+.annual-page{font-variant-numeric:tabular-nums}
+.annual-page .metric-note{white-space:normal;color:#60777f}
+.annual-page .metric-value{font-size:clamp(22px,2.1vw,36px)}
+.annual-page .panel-head p,.annual-note{color:#607980;font-size:14px;line-height:1.65}
+.annual-note{margin:14px 24px 18px}
+.annual-page .table-scroll th:first-child{min-width:118px}
+.annual-page .table-scroll td,.annual-page .table-scroll th{padding:15px 16px}
+.annual-page .table-scroll td:nth-child(3){font-weight:650;color:#106c60}
+.annual-alert{padding:13px 18px;border:1px solid #f1dfbb;background:#fff9ed;color:#83551d;font-size:14px;margin:0 0 22px;border-radius:10px;line-height:1.7}
+.annual-alert b{margin-right:10px}
+.annual-track{background:#e3efed;border-radius:5px;height:7px;margin:8px 0}
+.annual-track i,.annual-bars i{display:block;height:100%;background:#168876;border-radius:5px}
+.annual-bars{width:clamp(135px,17vw,330px);display:grid;gap:4px}
+.annual-bars i{height:7px}
+.annual-bars i+i,.annual-legend span+span:before{background:#abc1cc}
+.annual-legend{display:flex;gap:15px;white-space:nowrap;font-size:14px;color:#526e75}
+.annual-legend span:before{content:'';display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:3px;background:#168876}
+.annual-flag{display:block;color:#955d1a;margin-top:3px}
+@media(min-width:651px){.sidebar{overflow-y:auto}.sidebar nav{flex-shrink:0}.nav-item[data-view=annual]{padding-inline:12px;gap:8px;white-space:nowrap;font-size:15px}}
+@media(min-width:651px) and (max-width:1200px){.nav-item[data-view=annual]{font-size:14px;padding-inline:6px;gap:6px}}
+@media(max-width:650px){.sidebar .nav-item[data-view=annual]{min-width:max-content;padding-inline:10px}.annual-page .filters select{min-width:0}.annual-page .panel-head{flex-wrap:wrap}.annual-page .table-scroll th:first-child{min-width:94px}.annual-page .table-scroll td,.annual-page .table-scroll th{padding:13px 10px}.annual-page .metric-value{font-size:clamp(19px,5.4vw,25px)}.annual-page .metric-top i{display:none}.annual-note{margin:12px 18px}.annual-legend{padding-left:14px}}
+
+.yoy-panel .panel-head{padding-bottom:14px}
+.yoy-panel select{border:1px solid #d7e4e5;background:#fff;color:#21414b;border-radius:7px;padding:8px 12px;font-size:14px;min-height:38px}
+.yoy-switch{margin:0 24px 15px;display:inline-flex;gap:3px;background:#eff5f5;border-radius:9px;padding:4px}
+.yoy-switch button{border:none;background:transparent;border-radius:6px;padding:8px 16px;color:#405e68;font-size:14px;line-height:1.4}
+.yoy-switch button[aria-pressed=true]{color:white;background:#08776b;font-weight:600}
+.yoy-switch button:hover:not([aria-pressed=true]){background:#deebea}
+.yoy-summary{display:flex;gap:8px 20px;flex-wrap:wrap;align-items:center;margin:0 24px 17px;color:#435e67;font-size:14px;line-height:1.7}
+.yoy-summary b,.yoy-summary strong{color:#183a43}
+.yoy-summary b{font-size:17px}
+.yoy-summary>span{white-space:nowrap}
+.yoy-panel .annual-legend{justify-content:flex-start}
+.annual-page .yoy-panel table :is(th,td){padding:12px 16px}
+.annual-page .yoy-panel table th:first-child{min-width:80px}
+.annual-page .yoy-panel td:nth-child(3){color:#4d6673;font-weight:400}
+.annual-page .yoy-panel td:nth-child(2){font-weight:650;color:#106c60}
+.annual-page .yoy-panel .total td{font-weight:650}
+.annual-page .yoy-panel .delta.negative{color:#b54d36}
+.annual-page .yoy-panel .delta.positive{color:#067665}
+.yoy-panel .annual-bars{width:100%;min-width:130px}
+.yoy-panel table :is(td,th):last-child{width:30%}
+@media(max-width:1020px){
+ .yoy-panel table :is(td,th):last-child{display:none}
+ .annual-page .yoy-panel table :is(th,td){padding:12px 9px}
+}
+@media(max-width:650px){
+ .yoy-panel .panel-head{align-items:flex-start;gap:10px}
+ .yoy-panel .panel-head p{margin-left:0}
+ .yoy-switch{display:grid;grid-template-columns:1fr 1.2fr .65fr 1fr;margin:0 12px 13px}
+ .yoy-switch button{padding:9px 1px;font-size:13px;white-space:nowrap}
+ .yoy-summary{margin:0 16px 14px;gap:5px 12px;font-size:13px}
+ .annual-page .yoy-panel table :is(th,td){padding:12px 4px;font-size:clamp(11px,3.25vw,14px)}
+ .annual-page .yoy-panel table th:first-child{min-width:0;padding-left:9px;white-space:normal;line-height:1.4;max-width:70px}
+ .annual-page .yoy-panel table :is(th,td):nth-child(5){padding-right:9px}
+ .yoy-panel td .delta{font-size:inherit}
+}
+
+
+.annual-shop-filter{display:flex;align-items:center;gap:10px;color:#627b84;font-size:14px;min-width:0}
+#annual-store{position:relative;width:245px;min-width:0}
+#annual-store summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;color:#29444e;list-style:none;border:1px solid #dfe7e9;border-radius:6px;padding:8px 12px;min-height:38px;background:white}
+#annual-store summary::-webkit-details-marker{display:none}
+#annual-store summary span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#annual-store summary:after{content:"";width:7px;height:7px;flex:none;border:solid #506f78;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+#annual-store[open] summary{border-color:#168876;box-shadow:0 0 0 2px #cce8e3}
+.shop-picker{position:absolute;top:calc(100% + 7px);right:0;z-index:20;background:white;border:1px solid #dae8e7;border-radius:12px;padding:10px;width:min(380px,calc(100vw - 54px));box-shadow:0 10px 32px #14353724}
+.shop-picker input[type=search]{width:100%;font-size:16px}
+.shop-picker button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px;padding:10px;border:none;background:white;color:#20404a;font-size:14px;text-align:left;line-height:1.4;border-radius:6px}
+.shop-picker button[hidden]{display:none}
+.shop-picker button:hover,.shop-picker button:focus-visible,.shop-picker button[aria-pressed=true]{background:#e6f5f0;color:#036657}
+.shop-picker>button{color:#07796a;font-weight:650}
+.shop-picker>button span,.shop-picker small{font-size:12px;color:#627b84;font-weight:400}
+.shop-options{max-height:min(340px,38dvh);overflow:auto;overscroll-behavior:contain}
+.shop-options button{border-top:1px solid #ebf2f1;overflow-wrap:anywhere}
+.shop-options button>span+span{text-align:right;font-variant-numeric:tabular-nums;flex:none}
+.shop-options small,.store-flag{display:block;font-size:12px;margin-top:3px;color:#748790;font-weight:400}
+.shop-options p{text-align:center}
+.annual-shop-context{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:-5px 0 16px;color:#125e55;font-weight:600;overflow-wrap:anywhere}
+.annual-shop-context button{border:1px solid #c8e1dd;background:#fff;color:#09695c;border-radius:7px;flex:none;padding:7px 12px}
+.annual-shop-context+.metrics-grid .metric-value .delta{font-size:inherit}
+.annual-page .yoy-panel .panel-head h2{overflow-wrap:anywhere}
+@media(max-width:650px){
+ .annual-shop-filter{width:100%;justify-content:space-between}
+ #annual-store{width:66%}
+ .shop-picker{width:calc(151.51% + 4px)}
+ .annual-shop-context{font-size:13px}
+ .annual-shop-context~.yoy-panel .table-scroll table :is(th,td){padding:11px 7px;font-size:12px}
+ .annual-shop-context~.yoy-panel .table-scroll table th:first-child{min-width:58px}
+ .store-flag{font-size:10px}
+}
+.top-actions #local-open{display:inline-flex}.topbar strong{color:#006458}@media(max-width:500px){.topbar strong{font-size:16px}.topbar{padding:12px;align-items:center}.topbar p{font-size:11px}}</style></head><body><div id="app"><div style="padding:3em">正在加载试运行工作台，请使用支持 JavaScript 的浏览器。</div></div><div id="toast" role="status"></div><script>const lib={};
+lib['core']=(()=>{
+const REGIONS=['巴拉-京津冀直营','巴拉-华中直营','巴拉-深圳直营','巴拉-广州直营','巴拉-川渝直营','巴拉-长春子公司','巴拉-西北直营','巴拉-上海子公司'];
+const METRICS=['sales','increment','delivery','offhours','pickup'];
+const shortName=s=>s.replace(/^巴拉-/,'');
+const epoch=Date.UTC(1899,11,30);
+function dateValue(v){
+ if(v===null||v===undefined||v===''||v==='未知')return null;
+ let serial;
+ if(typeof v==='number')serial=v;
+ else {const m=String(v).match(/^(\d{4})[-/](\d{1,2})[-/](\d{1,2})(?:[ T](\d{1,2}):(\d{1,2})(?::(\d{1,2}))?)?/);if(!m)return null;serial=(Date.UTC(+m[1],+m[2]-1,+m[3],+(m[4]||0),+(m[5]||0),+(m[6]||0))-epoch)/86400000;}
+ if(!Number.isFinite(serial)||serial<20000||serial>100000)return null;
+ const dt=new Date(epoch+Math.round(serial*86400)*1000);
+ return {serial,date:dt.toISOString().slice(0,10),year:dt.getUTCFullYear(),month:dt.getUTCMonth()+1,day:dt.getUTCDate(),hour:dt.getUTCHours()};
+}
+function classify(row){
+ const pay=dateValue(row['支付时间']);if(!pay)return null;
+ const val=row['确认收货或核销时间'],receipt=dateValue(val),mode=String(row['配送方式']??'');
+ const offhours=pay.hour>=22||pay.hour<10,delivery=mode==='商家配送';
+ const pickup=mode.slice(0,4)==='到店自提'&&(val==null||val===''||(receipt!==null&&receipt.serial-pay.serial>0.24998842592322));
+ const goods=Number(row['商品实收金额']),refund=Number(row['售后金额']||0);
+ if(!Number.isFinite(goods)||!Number.isFinite(refund)||row['商品实收金额']==null||row['商品实收金额']==='')return {invalid:true};
+ return {pay,sales:Math.round(goods*100)-Math.round(refund*100),offhours,delivery,pickup,increment:offhours||delivery||pickup,unknownPickup:mode.startsWith('到店自提')&&val==='未知'};
+}
+function aggregateSheets(sheets,existingMapping={}){
+ const mapping={...existingMapping};let mappingConflicts=[];
+ for(const sheet of sheets){const h=sheet.rows[0]||[];const ai=h.indexOf('销售门店所在区域名称'),bi=h.indexOf('区域匹配');if(ai>=0&&bi>=0){const seen={};for(const r of sheet.rows.slice(1)){if(!r[ai]||!r[bi])continue;const value=r[bi]==='巴拉-北京子公司'?'巴拉-京津冀直营':r[bi];if(seen[r[ai]]&&seen[r[ai]]!==value)mappingConflicts.push(r[ai]);seen[r[ai]]=value;mapping[r[ai]]=value;}}}
+ if(mappingConflicts.length)throw Error('区域映射存在冲突，请先核对：'+mappingConflicts[0]);
+ const groups=new Map(),storeGroups=new Map(),storeNames={},storeNameDates={},periods=new Set(),unknown=new Map();let sourceSheets=0,rows=0,empty=0,invalid=0,unknownPickup=0;
+ for(const sheet of sheets){const h=sheet.rows[0]||[];if(!['订单编号','支付时间','商品实收金额','售后金额','配送方式','销售门店所在区域名称','确认收货或核销时间'].every(x=>h.includes(x)))continue;sourceSheets++;
+  for(const r of sheet.rows.slice(1)){const row=Object.fromEntries(h.map((k,i)=>[k,r[i]]));if(!row['订单编号']){empty++;continue;}const q=classify(row);if(!q||q.invalid){invalid++;continue;}rows++;if(q.unknownPickup)unknownPickup++;
+   const area=String(row['销售门店所在区域名称']??'');const region=mapping[area]||'未匹配';if(region==='未匹配')unknown.set(area,(unknown.get(area)||0)+1);
+   const period=q.pay.date.slice(0,7);periods.add(period);const key=q.pay.date+'|'+region;
+   const name=String(row['销售门店名称']||'未提供门店名称').trim(),code=String(row['销售门店编号']||'').trim(),id=code||('名称:'+name+(name==='未提供门店名称'?':'+period:''));
+   const storeKey=JSON.stringify([q.pay.date,region,id]);if(!storeNameDates[id]||q.pay.date>storeNameDates[id]){storeNames[id]=name;storeNameDates[id]=q.pay.date;}
+   if(!storeGroups.has(storeKey))storeGroups.set(storeKey,[q.pay.date,region,id,0,0,0]);
+   const sg=storeGroups.get(storeKey);sg[3]+=q.sales;if(q.increment)sg[4]+=q.sales;sg[5]++;
+   if(!groups.has(key))groups.set(key,{date:q.pay.date,region,sales:0,increment:0,delivery:0,offhours:0,pickup:0,rows:0,incrementRows:0,overlapRows:0});
+   const g=groups.get(key);g.sales+=q.sales;for(const k of METRICS.slice(1))if(q[k])g[k]+=q.sales;g.rows++;g.incrementRows+=Number(q.increment);g.overlapRows+=Number(Number(q.delivery)+Number(q.offhours)+Number(q.pickup)>1);
+  }
+ }
+ if(!sourceSheets||!rows)throw Error('没有找到原始订单数据。请导入含“订单编号、支付时间、商品实收金额、售后金额、配送方式、确认收货或核销时间、销售门店所在区域名称”的Excel。');
+ if(invalid)throw Error(`发现 ${invalid} 条订单缺少有效支付时间或金额，未应用此次导入，请修正后重试。`);
+ return {records:[...groups.values()].sort((a,b)=>a.date.localeCompare(b.date)||a.region.localeCompare(b.region)),stores:{names:storeNames,records:[...storeGroups.values()]},mapping,periods:[...periods].sort(),diagnostics:{rows,empty,invalid,unknownPickup,unmapped:[...unknown].map(([name,count])=>({name,count}))}};
+}
+function summary(state,period,day,region='all'){
+ const year=Number(period.slice(0,4)),month=period.slice(5,7),prev=`${year-1}-${month}`;
+ const includes=r=>region==='all'?REGIONS.includes(r.region):r.region===region;
+ const records=state.records.filter(includes),current=records.filter(r=>r.date.startsWith(period)&&+r.date.slice(8)<=day),previous=records.filter(r=>r.date.startsWith(prev)&&+r.date.slice(8)<=day);
+ const sum=rs=>Object.fromEntries([...METRICS,'rows','incrementRows','overlapRows'].map(k=>[k,rs.reduce((a,r)=>a+(r[k]||0),0)]));
+ const cur=sum(current),prior=sum(previous);const targets=state.targets[period]||{};const selected=region==='all'?REGIONS:[region];const target=selected.every(r=>typeof targets[r]==='number')?selected.reduce((a,r)=>a+targets[r],0):null;
+ const dates=state.records.filter(r=>r.date.startsWith(prev)).map(r=>+r.date.slice(8));const covered=dates.length>0&&Math.max(...dates)>=day;
+ return {cur,prior,target,covered,time:day/new Date(year,Number(month),0).getDate(),daysInMonth:new Date(year,Number(month),0).getDate(),growth:covered&&prior.increment!==0?cur.increment/prior.increment-1:null,attainment:target>0?cur.increment/target:null};
+}
+function validateBackup(v){if(v?.version!==1||!Array.isArray(v.records)||!v.records.length||!v.targets||!v.mapping)throw Error('备份格式不正确');if(v.records.length>200000)throw Error('备份记录数量过大');for(const r of v.records){if(!/^\d{4}-\d{2}-\d{2}$/.test(r.date)||typeof r.region!=='string'||!METRICS.every(k=>Number.isSafeInteger(r[k]))||!Number.isSafeInteger(r.rows))throw Error('备份数据校验未通过');}for(const [p,goals]of Object.entries(v.targets)){if(!/^\d{4}-\d{2}$/.test(p)||!goals||typeof goals!=='object')throw Error('备份目标格式不正确');for(const x of Object.values(goals))if(!Number.isSafeInteger(x)||x<0)throw Error('备份目标金额不正确');}if(Object.values(v.mapping).some(x=>typeof x!=='string'))throw Error('备份区域映射不正确');if(v.diagnostics?.unmapped&&!Array.isArray(v.diagnostics.unmapped))throw Error('备份核对信息不正确');return v;}
+
+return {REGIONS,METRICS,shortName,dateValue,classify,aggregateSheets,summary,validateBackup};})();
+lib['stores']=(()=>{
+const {REGIONS}=lib['core'];
+
+// Compact daily rows: date, region, store ID, net cents, incremental cents, detail count.
+function storePeriodMatches(state,period,stores=state.stores){
+ if(!stores?.records||!stores.names)return false;
+ const expected=new Map(),actual=new Map();
+ for(const r of state.records.filter(r=>r.date.startsWith(period)))expected.set(JSON.stringify([r.date,r.region]),[r.sales,r.increment,r.rows]);
+ if(!expected.size)return false;
+ for(const r of stores.records){if(!Array.isArray(r)||r.length!==6||!r.slice(0,3).every(x=>typeof x==='string')||!r.slice(3).every(Number.isSafeInteger)||typeof stores.names[r[2]]!=='string')return false;if(!r[0].startsWith(period))continue;const key=JSON.stringify(r.slice(0,2)),sum=actual.get(key)||[0,0,0];for(let i=0;i<3;i++)sum[i]+=r[i+3];actual.set(key,sum);}
+ return expected.size===actual.size&&[...expected].every(([k,v])=>v.every((n,i)=>n===actual.get(k)?.[i]));
+}
+
+// Old browser saves receive detail only when it exactly reconciles with their order data.
+function hydrateStores(state,seed){
+ let stores={names:{...(state.stores?.names||{})},records:[...(state.stores?.records||[])]};
+ for(const period of new Set(state.records.map(r=>r.date.slice(0,7)))){
+  if(storePeriodMatches(state,period,stores))continue;
+  stores.records=stores.records.filter(r=>r[0]?.slice(0,7)!==period);
+  if(storePeriodMatches(state,period,seed.stores)){stores.records.push(...seed.stores.records.filter(r=>r[0].startsWith(period)));stores.names={...seed.stores.names,...stores.names};}
+ }
+ return {...state,stores};
+}
+
+function storeSummary(state,period,day,region='all'){
+ const previous=`${+period.slice(0,4)-1}-${period.slice(5)}`;
+ const available=storePeriodMatches(state,period),priorAvailable=storePeriodMatches(state,previous);
+ const priorDates=state.records.filter(r=>r.date.startsWith(previous)).map(r=>+r.date.slice(8));
+ const covered=priorAvailable&&priorDates.length>0&&Math.max(...priorDates)>=day,groups=new Map();
+ if(!available)return {rows:[],available:false,covered:false};
+ for(const [date,area,id,sales,increment] of state.stores.records){
+  const current=date.startsWith(period);if(!current&&!(covered&&date.startsWith(previous)))continue;
+  if(+date.slice(8)>day||!(region==='all'?REGIONS.includes(area):region===area))continue;
+  const key=JSON.stringify([area,id]);
+  if(!groups.has(key))groups.set(key,{region:area,id,name:state.stores.names[id],current:0,prior:0,sales:0});
+  const row=groups.get(key);if(current){row.current+=increment;row.sales+=sales;}else row.prior+=increment;
+ }
+ const rows=[...groups.values()].map(r=>({...r,growth:covered&&r.prior!==0?r.current/r.prior-1:null,difference:covered?r.current-r.prior:null})).sort((a,b)=>b.current-a.current||b.prior-a.prior||a.id.localeCompare(b.id));
+ return {rows,available,covered};
+}
+
+return {storePeriodMatches,hydrateStores,storeSummary};})();
+lib['order-import']=(()=>{
+// Replace overlapping dates, never add duplicate daily aggregates.
+function orderRanges(records){
+ const groups=new Map();
+ for(const r of records){const p=r.date.slice(0,7);const dates=groups.get(p)||[];dates.push(r.date);groups.set(p,dates);}
+ return [...groups].sort(([a],[b])=>a.localeCompare(b)).map(([period,dates])=>{dates.sort();return {period,start:dates[0],end:dates.at(-1)};});
+}
+function orderCoverage(records,period){
+ const dates=[...new Set(records.filter(r=>r.date.startsWith(period)).map(r=>r.date))].sort();
+ if(!dates.length)return {start:null,end:null,missing:[]};
+ const present=new Set(dates),missing=[];
+ for(let day=1;day<=+dates.at(-1).slice(8);day++){const date=period+'-'+String(day).padStart(2,'0');if(!present.has(date))missing.push(date);}
+ return {start:dates[0],end:dates.at(-1),missing};
+}
+function mergeOrderData(state,data,mode='range'){
+ if(!['range','month'].includes(mode))throw Error('订单更新方式无效');
+ const ranges=orderRanges(data.records);if(!ranges.length)throw Error('没有可更新的订单');
+ const replaced=date=>ranges.some(r=>mode==='month'?date.startsWith(r.period):date>=r.start&&date<=r.end);
+ return {...state,records:[...state.records.filter(r=>!replaced(r.date)),...data.records].sort((a,b)=>a.date.localeCompare(b.date)||a.region.localeCompare(b.region)),
+  stores:{names:{...(state.stores?.names||{}),...data.stores.names},records:[...(state.stores?.records||[]).filter(r=>!replaced(r[0])),...data.stores.records]},
+  mapping:data.mapping,diagnostics:data.diagnostics};
+}
+
+return {orderRanges,orderCoverage,mergeOrderData};})();
+lib['products']=(()=>{
+const {REGIONS,dateValue}=lib['core'];
+const INCREMENT_TYPES=['配送','有效自提','非营业时间'];
+function productYear(record){if(record.year!==undefined)return String(record.year??'').trim()||'未提供年份';return String(record.season??'').trim().match(/^(\d{4})Q\d+$/i)?.[1]||'未提供年份';}
+function isProductWorkbook(sheets){return sheets.some(s=>['日期','二级渠道','零售额本期值','增量订单'].every(h=>s.rows[0]?.includes(h)));}
+function aggregateProducts(sheets){
+ const groups=new Map(),periods=new Set();let readRows=0,selectedChannels=0,excludedChannel=0,maxz=0,excludedNonIncrement=0,includedRows=0,invalid=0;
+ for(const s of sheets){const h=s.rows[0]||[];if(!['日期','二级渠道','零售额本期值','增量订单','款号','中类','零售量本期值'].every(x=>h.includes(x)))continue;
+  for(const row of s.rows.slice(1)){if(row.every(v=>v==null||v===''))continue;readRows++;const r=Object.fromEntries(h.map((k,i)=>[k,row[i]])),region=r['二级渠道'];if(!REGIONS.includes(region)){excludedChannel++;if(String(region).toLowerCase()==='maxz')maxz++;continue;}selectedChannels++;
+   const date=dateValue(r['日期']);if(date)periods.add(date.date.slice(0,7));if(!INCREMENT_TYPES.includes(r['增量订单'])){excludedNonIncrement++;continue;}
+   const amount=Number(r['零售额本期值']),qty=Number(r['零售量本期值']);if(!date||r['零售额本期值']==null||r['零售额本期值']===''||!Number.isFinite(amount)||!Number.isFinite(qty)){invalid++;continue;}
+   includedRows++;const item={date:date.date,region,sku:String(r['款号']??'未提供款号'),category:String(r['中类']??'未分类'),year:String(r['年份']??'').trim()||'未提供年份',season:String(r['产品季']??r['季节']??'未分类').trim()||'未分类',newness:String(r['新老品']??'未分类'),type:r['增量订单']};const key=JSON.stringify(item);
+   if(!groups.has(key))groups.set(key,{...item,retail:0,qty:0,rows:0});const group=groups.get(key);group.retail+=Math.round(amount*100);group.qty+=qty;group.rows++;
+  }
+ }
+ if(invalid)throw Error(`商品表有 ${invalid} 条增量明细的日期或零售额无效，请修正后导入。`);
+ if(!selectedChannels||!periods.size)throw Error('没有找到这8个区域的有效商品数据，请核对二级渠道及日期字段。');
+ return {records:[...groups.values()],periods:[...periods].sort(),diagnostics:{readRows,selectedChannels,excludedChannel,maxz,excludedNonIncrement,includedRows,invalid}};
+}
+function productSummary(records){return {retail:records.reduce((a,r)=>a+r.retail,0),qty:records.reduce((a,r)=>a+r.qty,0),rows:records.reduce((a,r)=>a+r.rows,0),skus:new Set(records.map(r=>r.sku)).size};}
+function groupProducts(records,field){const g=new Map();for(const r of records){const key=field==='year'?productYear(r):r[field];if(!g.has(key))g.set(key,{name:key,records:[]});g.get(key).records.push(r);}return [...g.values()].map(x=>({name:x.name,...productSummary(x.records),delivery:x.records.filter(r=>r.type==='配送').reduce((a,r)=>a+r.retail,0),pickup:x.records.filter(r=>r.type==='有效自提').reduce((a,r)=>a+r.retail,0),offhours:x.records.filter(r=>r.type==='非营业时间').reduce((a,r)=>a+r.retail,0)})).sort((a,b)=>b.retail-a.retail);}
+
+return {INCREMENT_TYPES,productYear,isProductWorkbook,aggregateProducts,productSummary,groupProducts};})();
+lib['product-shares']=(()=>{
+const {productSummary,groupProducts}=lib['products'];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=v=>(v/1000000).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const percent=(v,total)=>total===0?'—':(v/total*100).toFixed(2)+'%';
+function productShareData(records,field){const total=productSummary(records);return {total,groups:groupProducts(records,field).map(r=>({...r,share:total.retail===0?null:r.retail/total.retail}))};}
+function panel(records,field,title){
+ const {total,groups}=productShareData(records,field),lead=groups[0];
+ return `<section class="panel share-panel" data-share-panel="${field}"><div class="panel-head"><div><h2>${title}占比</h2><p>按零售额本期值 · 共 ${groups.length} 个${title}</p></div><button class="button" data-product-share-export="${field}">导出占比</button></div>${lead?`<div class="share-leader"><span>占比最高 · ${esc(lead.name)}</span><strong>${percent(lead.retail,total.retail)}</strong><small>${money(lead.retail)} 万元 / 合计 ${money(total.retail)} 万元</small></div>`:''}<div class="table-scroll share-table-scroll"><table><thead><tr><th>${title}</th><th>增量零售额（万元）</th><th>销售额占比</th><th>零售量</th></tr></thead><tbody>${groups.map(r=>`<tr><th>${esc(r.name)}</th><td>${money(r.retail)}</td><td><div class="share-cell"><span class="share-track"><i style="width:${r.share===null?0:Math.max(0,Math.min(100,r.share*100))}%"></i></span><strong>${percent(r.retail,total.retail)}</strong></div></td><td>${r.qty.toLocaleString()}</td></tr>`).join('')||'<tr><td colspan="4" class="store-empty">当前筛选范围没有商品数据</td></tr>'}<tr class="total"><th>合计</th><td>${money(total.retail)}</td><td>${percent(total.retail,total.retail)}</td><td>${total.qty.toLocaleString()}</td></tr></tbody></table></div><p class="footnote inset share-footnote">占比＝该${title}增量零售额 ÷ 当前筛选范围增量零售额。全部分类均已列出；显示百分比可能存在四舍五入差异。</p></section>`;
+}
+function renderProductShares(records){return `<div class="product-share-grid">${panel(records,'year','年份')}${panel(records,'season','产品季')}</div>${records.some(r=>r.year===undefined)?'<p class="footnote">旧版记录按产品季中的年份兼容展示；新导入记录直接使用原表“年份”列，空白年份单独列为“未提供年份”。</p>':''}`;}
+function productShareExport(records,field,period,day,region){const {total,groups}=productShareData(records,field),title=field==='year'?'年份':'产品季';return [['统计开始','统计截止','区域范围',title,'零售额本期值合计（元）','销售额占比','零售量本期值'],...groups.map(r=>[period+'-01',period+'-'+String(day).padStart(2,'0'),region==='all'?'直营合计（8个区域）':region,r.name,(r.retail/100).toFixed(2),percent(r.retail,total.retail),r.qty]),[period+'-01',period+'-'+String(day).padStart(2,'0'),region==='all'?'直营合计（8个区域）':region,'合计',(total.retail/100).toFixed(2),percent(total.retail,total.retail),total.qty]];}
+
+return {productShareData,renderProductShares,productShareExport};})();
+lib['product-ui']=(()=>{
+const {renderProductShares}=lib['product-shares'];
+const {REGIONS,shortName}=lib['core'];
+const {productSummary,groupProducts}=lib['products'];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=v=>(v/1000000).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const share=(v,t)=>t!==0?(v/t*100).toFixed(1)+'%':'—';
+const filteredProducts=(state,period,day,region)=>(state.products?.records||[]).filter(r=>r.date.startsWith(period)&&+r.date.slice(8)<=day&&(region==='all'||r.region===region));
+function renderProducts(state,period,day,region,controls,query='',group='category'){
+ if(!state.products)return '<section class="panel inset"><h2>尚未导入商品数据</h2><p>请在数据管理中导入含“二级渠道、增量订单、零售额本期值”的商品Excel。</p></section>';
+ const rows=filteredProducts(state,period,day,region),total=productSummary(rows),regions=groupProducts(rows,'region'),groups=groupProducts(rows,group),skuRows=rows.filter(r=>!query||r.sku.toLowerCase().includes(query.toLowerCase())||r.category.includes(query)),skus=groupProducts(skuRows,'sku').slice(0,30),types=groupProducts(rows,'type');
+ return `${controls()}<div class="product-notice"><strong>商品分析口径</strong><span>仅含8个区域，已排除 MaxZ。金额唯一来源：<b>零售额本期值</b>；筛选“增量订单”＝配送 / 有效自提 / 非营业时间。</span></div><div class="metrics-grid"><article class="metric teal"><div class="metric-top">增量零售额</div><div class="metric-value">${money(total.retail)}<small>万</small></div><div class="metric-note">商品维度，独立于订单总览</div></article><article class="metric blue"><div class="metric-top">零售量本期值</div><div class="metric-value">${total.qty.toLocaleString()}<small>件</small></div><div class="metric-note">按同一增量范围汇总</div></article><article class="metric violet"><div class="metric-top">商品款数</div><div class="metric-value">${total.skus.toLocaleString()}<small>款</small></div><div class="metric-note">款号去重统计</div></article><article class="metric amber"><div class="metric-top">增量商品明细</div><div class="metric-value">${total.rows.toLocaleString()}<small>条</small></div><div class="metric-note">${regions.length} 个二级渠道</div></article></div><section class="panel"><div class="panel-head"><div><h2>二级渠道商品业绩</h2><p>按零售额排序 · 金额单位：万元</p></div><button class="button" data-export>导出商品汇总</button></div><div class="table-scroll"><table><thead><tr><th>二级渠道</th><th>增量零售额</th><th>金额占比</th><th>零售量</th><th>款数</th><th>配送零售额</th><th>有效自提零售额</th><th>非营业时间零售额</th></tr></thead><tbody>${regions.map(r=>`<tr><th><button class="text-button" data-product-region="${r.name}">${shortName(r.name)}</button></th><td><strong>${money(r.retail)}</strong></td><td>${share(r.retail,total.retail)}</td><td>${r.qty.toLocaleString()}</td><td>${r.skus.toLocaleString()}</td><td>${money(r.delivery)}</td><td>${money(r.pickup)}</td><td>${money(r.offhours)}</td></tr>`).join('')}<tr class="total"><th>选中范围合计</th><td>${money(total.retail)}</td><td>${share(total.retail,total.retail)}</td><td>${total.qty.toLocaleString()}</td><td>${total.skus.toLocaleString()}</td><td>${money(types.find(t=>t.name==='配送')?.retail||0)}</td><td>${money(types.find(t=>t.name==='有效自提')?.retail||0)}</td><td>${money(types.find(t=>t.name==='非营业时间')?.retail||0)}</td></tr></tbody></table></div><p class="footnote inset">三项使用商品表“增量订单”的互斥标签，可相加。这里的“非营业时间”金额不使用单独“非营业时间”列重新计算。</p></section>${renderProductShares(rows)}<div class="two-columns"><section class="panel"><div class="panel-head"><div><h2>商品结构</h2><p>按商品维度拆解增量零售额</p></div><select id="product-group" aria-label="商品结构维度">${[['category','中类'],['year','年份'],['season','产品季'],['newness','新老品']].map(([k,n])=>`<option value="${k}" ${group===k?'selected':''}>${n}</option>`).join('')}</select></div><div class="category-list">${(group==='year'||group==='season'?groups:groups.slice(0,12)).map(r=>`<div class="category-row"><span>${esc(r.name)}</span><div class="category-bar"><i style="width:${Math.max(0,Math.min(100,r.retail/Math.max(groups[0]?.retail,1)*100))}%"></i></div><strong>${money(r.retail)}万</strong><small>${share(r.retail,total.retail)}</small></div>`).join('')}</div></section><section class="panel"><div class="panel-head"><div><h2>增量订单构成</h2><p>直接使用源表分类</p></div></div><div class="product-types">${types.map(t=>`<div><span>${t.name}</span><strong>${money(t.retail)}<small> 万</small></strong><p>${share(t.retail,total.retail)} 的增量零售额 · ${t.rows.toLocaleString()} 条明细</p></div>`).join('')}</div><div class="inset subtle-note">本文件只包含2026年数据，因此商品页暂不展示同比，避免混用去年订单口径。</div></section></div><section class="panel"><div class="panel-head"><div><h2>商品款号排行</h2><p>按零售额排序，展示前30款</p></div><form id="product-search"><input id="product-query" aria-label="搜索款号或中类" placeholder="搜索款号或中类" value="${esc(query)}"><button class="button" type="submit">查询</button></form></div><div class="table-scroll"><table><thead><tr><th>款号</th><th>中类</th><th>增量零售额（万元）</th><th>零售量</th><th>覆盖区域</th><th>商品明细数</th></tr></thead><tbody>${skus.map(r=>{const matches=rows.filter(x=>x.sku===r.name);return `<tr><th>${esc(r.name)}</th><td>${esc([...new Set(matches.map(x=>x.category))].join('、'))}</td><td>${money(r.retail)}</td><td>${r.qty.toLocaleString()}</td><td>${new Set(matches.map(x=>x.region)).size}</td><td>${r.rows}</td></tr>`;}).join('')||'<tr><td colspan="6">没有匹配的商品</td></tr>'}</tbody></table></div></section><p class="footnote">${state.products.sourceName?'商品数据文件：'+esc(state.products.sourceName)+'。':''}原订单总览保持原数据与计算口径。</p>`;
+}
+function productExport(state,period,day,region){const records=filteredProducts(state,period,day,region),t=productSummary(records),groups=groupProducts(records,'region');return [['二级渠道','零售额本期值合计（元）','金额占比','零售量本期值','款数','配送（元）','有效自提（元）','非营业时间（元）'],...groups.map(r=>[r.name,(r.retail/100).toFixed(2),share(r.retail,t.retail),r.qty,r.skus,(r.delivery/100).toFixed(2),(r.pickup/100).toFixed(2),(r.offhours/100).toFixed(2)])];}
+
+return {filteredProducts,renderProducts,productExport};})();
+lib['store-ui']=(()=>{
+const {shortName}=lib['core'];
+const {storeSummary}=lib['stores'];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=v=>(v/1000000).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const pct=v=>v==null?'—':`${v>0?'+':''}${(v*100).toFixed(1)}%`;
+const delta=v=>`<span class="delta ${v==null?'muted':v>=0?'positive':'negative'}">${pct(v)}</span>`;
+function selected(state,period,day,region,query){const result=storeSummary(state,period,day,region),q=query.trim().toLowerCase();return {...result,filtered:result.rows.filter(r=>!q||`${r.id} ${r.name}`.toLowerCase().includes(q))};}
+function renderStores(state,period,day,region,query=''){
+ const data=selected(state,period,day,region,query),scope=region==='all'?'8个直营区域':shortName(region);
+ const head=`<div class="panel-head"><div><h2>${esc(scope)} · 门店增量同比</h2><p>${period}-01 至 ${period}-${String(day).padStart(2,'0')} · 同比去年相同日期 · 金额单位：万元</p></div><button class="button" id="export-stores" ${data.available?'':'disabled'}>导出门店明细</button></div>`;
+ if(!data.available)return `<section class="panel">${head}<p class="inset">当前订单数据尚无可核对的门店明细，请在“数据管理”重新导入含销售门店编号、名称的原始累计订单表。</p></section>`;
+ const total=data.filtered.reduce((a,r)=>({current:a.current+r.current,prior:a.prior+r.prior,sales:a.sales+r.sales}),{current:0,prior:0,sales:0});
+ const cells=r=>`<td>${money(r.current)}</td><td>${data.covered?money(r.prior):'—'}</td><td>${delta(data.covered&&r.prior!==0?r.current/r.prior-1:null)}</td><td>${data.covered?money(r.current-r.prior):'—'}</td><td>${money(r.sales)}</td>`;
+ return `<section class="panel store-panel">${head}<div class="store-toolbar"><form id="store-search"><input id="store-query" aria-label="搜索门店名称或编号" placeholder="搜索门店名称或编号" value="${esc(query)}"><button class="button">查询</button>${query?'<button type="button" class="text-button" id="clear-store-search">清除</button>':''}</form><span>显示 ${data.filtered.length} / ${data.rows.length} 家门店 · 按本期增量降序</span></div>${!data.covered?'<p class="warning inset">去年同期门店数据不足，本期金额正常展示，同期及同比暂不计算。</p>':''}<div class="table-scroll store-table-scroll"><table id="store-table"><thead><tr><th>门店名称 / 编号</th><th>归属区域</th><th>本期增量</th><th>去年同期增量</th><th>增量同比</th><th>增量差额</th><th>云店销售</th></tr></thead><tbody><tr class="total"><th>${query?'搜索结果合计':'门店合计'}</th><td>${esc(scope)}</td>${cells(total)}</tr>${data.filtered.map(r=>`<tr><th>${esc(r.name)}<small>${esc(r.id.startsWith('名称:')?'无编号，按名称匹配':r.id)}</small></th><td>${esc(shortName(r.region))}</td>${cells(r)}</tr>`).join('')}${!data.filtered.length?'<tr><td colspan="7" class="store-empty">未找到符合条件的门店</td></tr>':''}</tbody></table></div><p class="footnote inset store-note">门店按编号匹配两年数据；缺少编号时按名称匹配。保留仅去年有业绩的门店，去年同期增量为0时同比显示“—”。归属区域沿用各期订单映射，未搜索时门店合计与上方区域汇总一致。</p></section>`;
+}
+function storeExport(state,period,day,region,query=''){
+ const d=selected(state,period,day,region,query);
+ const yuan=v=>(v/100).toFixed(2);
+ return [['统计开始','统计结束','归属区域','门店编号','门店名称','本期增量（元）','去年同期增量（元）','增量同比','增量差额（元）','云店销售（元）'],...d.filtered.map(r=>[period+'-01',period+'-'+String(day).padStart(2,'0'),r.region,r.id.startsWith('名称:')?'':r.id,r.name,yuan(r.current),d.covered?yuan(r.prior):'—',pct(r.growth),d.covered?yuan(r.difference):'—',yuan(r.sales)])];
+}
+
+return {renderStores,storeExport};})();
+function simulate(regions){
+ const data={records:[],stores:{records:[],names:{}},products:{records:[]},targets:{}},annual={},shops=[]
+ for(const [j,r] of regions.entries()){
+  const id='DEMO'+(j+1),name='示例门店 '+(j+1)
+  data.stores.names[id]=name
+  const years=[0,1].map(y=>Array.from({length:11},(_,i)=>{
+   const n=(30+((j*7+i*13+y*4)%17))*100000
+   return [n,n/5,n/2,n/2]
+  }))
+  annual[r]={target:52000000,months:years};shops.push([r,id,name,...years])
+  for(const year of [2025,2026]){
+   const p=year+'-12'
+   ;(data.targets[p]??={})[r]=5500000
+   for(let d=1;d<=8;d++){
+    const date=p+'-'+String(d).padStart(2,'0'),n=10000*(6+(j*5+d*2+year)%20)
+    data.records.push({date,region:r,sales:n*2,increment:n,delivery:n/2,pickup:n/2,offhours:n/5,rows:20,incrementRows:10,overlapRows:2})
+    data.stores.records.push([date,r,id,2*n,n,20])
+    if(year===2026)data.products.records.push({date,region:r,sku:'DEMO-'+j,category:['示例外套','示例裤装'][j%2],year:String(2026-j%2),season:(2026-j%2)+'Q'+(j%4+1),newness:'示例款',type:['配送','有效自提','非营业时间'][d%3],retail:n,qty:10,rows:10})
+   }
+  }
+ }
+ return {schema:'desk.report/1',data,annual,shops,demo:true}
+}
+
+let lastListener=null
+function start(pack){
+ const {REGIONS,validateBackup}=lib.core
+ const {data,annual,shops,demo}=pack
+ if(pack.schema!=='desk.report/1'||!Array.isArray(shops)||!annual||!data)throw Error('格式不匹配')
+ validateBackup({...data,version:1,mapping:{}})
+ if(!data.records.every(v=>REGIONS.includes(v.region))||!REGIONS.every(r=>annual[r]?.months?.length===2&&annual[r].months.every(y=>y.length===11&&y.every(row=>row.length===4&&row.every(Number.isSafeInteger)))&&Number.isSafeInteger(annual[r].target)))throw Error('缺少区域数据')
+ if(!shops.every(([r,id,name,...years])=>REGIONS.includes(r)&&typeof id==='string'&&typeof name==='string'&&years.length===2&&years.every(y=>y.length>=11&&y.every(z=>!z||z.length===4&&z.every(Number.isSafeInteger)))))throw Error('门店格式错误')
+ if(data.products?.records.some(x=>!REGIONS.includes(x.region)||!['配送','有效自提','非营业时间'].includes(x.type)||!/^\d{4}-\d{2}-\d{2}$/.test(x.date)||!Number.isFinite(x.rows)||!Number.isFinite(x.retail)||!Number.isFinite(x.qty)))throw Error('商品格式错误')
+ if(lastListener)document.removeEventListener('pointerdown',lastListener)
+ lib['annual-data']={ANNUAL:annual}
+ lib['annual-store-data']={STORES:shops}
+lib['annual-stores']=(()=>{
+const {REGIONS,shortName}=lib['core'];
+const {storePeriodMatches}=lib['stores'];
+const {STORES}=lib['annual-store-data'];
+
+const totals=months=>[0,1,2,3].map(i=>months.some(m=>m&&m[i]==null)?null:months.reduce((s,m)=>s+(m?.[i]??0),0));
+const key=(region,id)=>region+'|'+id;
+const empty=[0,0,0,0];
+const unavailable=[null,null,null,null];
+const escapeStore=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
+
+// The live report stores increments by day. Only reuse the December component
+// breakdown if both the cutoff and the store and regional amounts still match.
+function liveDecember(state,day,y){
+ const period=(2026-y)+'-12';
+ if(!storePeriodMatches(state,period))return null;
+ const map=new Map();
+ for(const [date,r,id,,amount] of state.stores.records){
+  if(!date.startsWith(period)||+date.slice(8)>day||!REGIONS.includes(r))continue;
+  const k=key(r,id);
+  if(!map.has(k))map.set(k,{r,id,value:0});
+  map.get(k).value+=amount;
+ }
+ if(day===10){
+  const matching=new Set(REGIONS);
+  for(const [r,id,,cur,prev] of STORES){
+   const cached=(y?prev:cur)[11],live=map.get(key(r,id));
+   if(cached?.[0]!==live?.value)matching.delete(r);
+   if(cached&&live)live.snapshot=cached;
+  }
+  for(const row of map.values())if(!row.snapshot)matching.delete(row.r);
+  for(const r of matching){
+   const rows=state.records.filter(a=>a.region===r&&a.date.startsWith(period)&&+a.date.slice(8)<=day);
+   const components=totals([...map.values()].filter(a=>a.r===r).map(a=>a.snapshot));
+   if(['increment','offhours','delivery','pickup'].some((k,i)=>components[i]!==rows.reduce((s,v)=>s+v[k],0)))matching.delete(r);
+  }
+  for(const row of map.values())if(!matching.has(row.r))delete row.snapshot;
+ }
+ return map;
+}
+
+function withStores(report,state,storeKey){
+ const {region,count,dec}=report;
+ const scoped=r=>region==='all'||r===region;
+ const entries=new Map();
+ for(const [r,id,name,cur,prev] of STORES){
+  if(scoped(r))entries.set(key(r,id),{r,id,name,years:[cur.slice(0,Math.min(11,count)),prev.slice(0,Math.min(11,count))]});
+ }
+ const live=count===12?[liveDecember(state,dec.day,0),dec.prior?liveDecember(state,dec.day,1):null]:[];
+ for(const map of live)if(map)for(const [k,{r,id}] of map){
+  if(!scoped(r))continue;
+  if(!entries.has(k))entries.set(k,{r,id,years:[Array(11).fill(null),Array(11).fill(null)]});
+  entries.get(k).name=state.stores.names[id];
+ }
+ const choices=[];
+ for(const [k,entry] of entries){
+  live.forEach((map,y)=>{
+   const record=map?.get(k);
+   entry.years[y].push(!map?unavailable:record?(record.snapshot||[record.value,null,null,null]):null);
+  });
+  const [a,b]=entry.years;
+  if(!a.some(m=>m?.[0]!=null)&&!b.some(m=>m?.[0]!=null))continue;
+  choices.push({...entry,key:k,cur:totals(a),prev:totals(b)});
+ }
+ choices.sort((a,b)=>b.cur[0]-a.cur[0]||b.prev[0]-a.prev[0]||a.id.localeCompare(b.id));
+ const store=choices.find(s=>s.key===storeKey);
+ if(!store)return {...report,choices};
+ const monthly=report.monthly.map((row,i)=>{
+  const [a,b]=store.years.map(year=>year[i]);
+  const flag=a===unavailable||b===unavailable?'门店数据不完整':!a&&!b?'两年均无订单':!a?'本期无订单':!b?'同期无订单':'';
+  return {label:row.label,cur:a||empty,prev:b===unavailable?null:b||empty,flag};
+ });
+ const combined={label:store.name,cur:store.cur,prev:store.prev[0]==null?null:store.prev};
+ return {...report,store,choices,combined,monthly,comparable:combined.prev!=null&&combined.cur[0]!=null};
+}
+
+function storePicker(report,amount,change){
+ const {choices,store}=report;
+ const title=store?escapeStore(store.name):'全部门店（'+choices.length+' 家）';
+ const list=choices.map(s=>`<button type="button" data-annual-store="${escapeStore(s.key)}" aria-pressed="${s===store}"><span>${escapeStore(s.name)}<small>${shortName(s.r)} · ${escapeStore(s.id)}</small></span><span>${amount(s.cur[0])}<small>${change(s.cur[0],s.prev[0])}</small></span></button>`).join('');
+ return `<div class="annual-shop-filter">门店<details id="annual-store"><summary title="${title}"><span>${title}</span></summary>
+ <div class="shop-picker"><input type="search" id="shop-search" autocomplete="off" placeholder="搜索门店名称或编号" aria-label="搜索门店名称或编号">
+ <button type="button" data-annual-store="">全部门店<span>累计增量（万） / 同比</span></button>
+ <div class="shop-options">${list}<p hidden>未找到匹配的门店</p></div></div></details></div>`;
+}
+
+function bindStorePicker(picker,select){
+ const input=picker.querySelector('input');
+ const buttons=[...picker.querySelectorAll('.shop-options button')];
+ const reset=()=>{input.value='';input.oninput();};
+ input.oninput=()=>{
+  const q=input.value.trim().toLowerCase();
+  for(const button of buttons)button.hidden=!button.firstElementChild.textContent.toLowerCase().includes(q);
+  picker.querySelector('p').hidden=buttons.some(b=>!b.hidden);
+  picker.querySelector('.shop-options').scrollTop=0;
+ };
+ picker.ontoggle=()=>{
+  if(picker.open)input.focus({preventScroll:true});
+  else reset();
+ };
+ picker.onclick=e=>{
+  const button=e.target.closest('[data-annual-store]');
+  if(button)select(button.dataset.annualStore);
+ };
+ picker.onkeydown=e=>{
+  if(e.key==='Escape'){picker.open=false;picker.querySelector('summary').focus();}
+  if(e.target===input&&['ArrowDown','Enter'].includes(e.key)){
+   e.preventDefault();const first=buttons.find(b=>!b.hidden);
+   if(first&&e.key==='Enter'&&input.value.trim())select(first.dataset.annualStore);
+   else first?.focus();
+  }
+ };
+ picker.onfocusout=e=>{if(e.relatedTarget&&!picker.contains(e.relatedTarget))picker.open=false;};
+}
+
+return {escapeStore,withStores,storePicker,bindStorePicker};})();
+lib['annual']=(()=>{
+const {withStores,storePicker,escapeStore}=lib['annual-stores'];
+const {REGIONS, shortName, summary}=lib['core'];
+const {ANNUAL}=lib['annual-data'];
+const {orderCoverage}=lib['order-import'];
+
+const keys=['increment','offhours','delivery','pickup'];
+const names=['增量','非营业时间','商配','有效自提'];
+const sum=values=>values.reduce((a,b)=>a+b,0);
+const total=rows=>keys.map((_,j)=>sum(rows.map(row=>row[j])));
+const amount=v=>v==null?'—':(v/1e6).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const rate=v=>v==null?'—':(v*100).toFixed(1)+'%';
+const ratio=(a,b)=>a==null||!b?null:a/b;
+const growth=(a,b)=>a==null||!b?null:a/b-1;
+const change=(a,b)=>{const g=growth(a,b);return g==null?'—':'<span class="delta '+(g>=0?'positive':'negative')+'">'+(g>0?'+':'')+rate(g)+'</span>';};
+const allLabel='直营合计';
+
+function decemberStatus(state){
+ const current=orderCoverage(state.records,'2026-12');
+ const day=Number(current.end?.slice(8)||0);
+ const prior=orderCoverage(state.records,'2025-12');
+ const available=day>0&&!current.missing.length;
+ return {day,available,prior:available&&Number(prior.end?.slice(8)||0)>=day&&!prior.missing.some(d=>Number(d.slice(8))<=day)};
+}
+function annualReport(state,through=11,region='all',storeKey=''){
+ const dec=decemberStatus(state);
+ const count=through===12&&dec.available?12:Math.max(1,Math.min(11,through));
+ const selection=region==='all'?REGIONS:[region];
+ const comparable=count!==12||dec.prior;
+ const rows=selection.map(r=>{
+  const {months,target}=ANNUAL[r];
+  const current=months[0].slice(0,count),prior=months[1].slice(0,count);
+  if(count===12){
+   const s=summary(state,'2026-12',dec.day,r);
+   current.push(keys.map(k=>s.cur[k]));
+   if(comparable)prior.push(keys.map(k=>s.prior[k]));
+  }
+  return {label:shortName(r),target,cur:total(current),prev:comparable?total(prior):null,current,prior};
+ });
+ const combined={label:region==='all'?allLabel:shortName(region),target:sum(rows.map(r=>r.target)),cur:total(rows.map(r=>r.cur)),prev:comparable?total(rows.map(r=>r.prev)):null};
+ const monthly=Array.from({length:count},(_,i)=>({
+  label:i===11?'12月1—'+dec.day+'日':(i+1)+'月',
+  cur:total(rows.map(r=>r.current[i])),prev:i===11&&!comparable?null:total(rows.map(r=>r.prior[i])),
+  flag:i===11&&!comparable?'同期数据不完整':''
+ }));
+ const period=count===12?'1月1日—12月'+dec.day+'日':count===1?'1月':'1—'+count+'月';
+ return withStores({rows,combined,monthly,period,count,dec,region,comparable},state,storeKey);
+}
+const cols=['区域','年度目标','累计增量','年度达成率','距目标差额','同期增量','增量同比',...names.slice(1).flatMap(n=>[n,'同期'+n,n+'同比',n+'占比'])];
+const regionValues=(r,fmt,pct,diff)=>[r.label,fmt(r.target),fmt(r.cur[0]),pct(ratio(r.cur[0],r.target)),fmt(r.target-r.cur[0]),fmt(r.prev?.[0]),diff(r.cur[0],r.prev?.[0]),...[1,2,3].flatMap(j=>[fmt(r.cur[j]),fmt(r.prev?.[j]),diff(r.cur[j],r.prev?.[j]),pct(ratio(r.cur[j],r.cur[0]))])];
+const tableHead=labels=>'<thead><tr>'+labels.map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead>';
+const tableRow=(cells,cls='')=>'<tr class="'+cls+'"><th scope="row">'+cells[0]+'</th>'+cells.slice(1).map(x=>'<td>'+x+'</td>').join('')+'</tr>';
+const option=(v,text,selected)=>'<option value="'+v+'"'+(selected?' selected':'')+'>'+text+'</option>';
+const displayNames=['云店增量','非营业时间','商配','有效自提'];
+const difference=(a,b)=>a==null||b==null?null:a-b;
+const signedMoney=v=>v==null?'—':(v>0?'+':'')+amount(v);
+function moneyChange(v){
+ if(v==null||v===0)return signedMoney(v);
+ return '<span class="delta '+(v>0?'positive':'negative')+'">'+signedMoney(v)+'</span>';
+}
+function monthlyAnalysis(report,metric=0){
+ const rows=report.monthly.map(m=>{
+  const current=m.cur[metric],prior=m.prev?.[metric]??null;
+  return {label:m.label,flag:report.store?m.flag:"",current,prior,diff:difference(current,prior),yoy:growth(current,prior)};
+ });
+ const comparable=rows.filter(m=>m.diff!=null);
+ const gains=comparable.filter(m=>m.diff>0).sort((a,b)=>b.diff-a.diff);
+ const losses=comparable.filter(m=>m.diff<0).sort((a,b)=>a.diff-b.diff);
+ return {rows,gains,losses,flat:comparable.length-gains.length-losses.length,missing:rows.length-comparable.length};
+}
+function highlights({gains,losses,flat,missing},delta,unit){
+ const info=['<b>'+gains.length+'</b> 个月增长','<b>'+losses.length+'</b> 个月下降'];
+ if(flat)info.push(flat+' 个月持平');
+ if(missing)info.push(missing+' 个月数据不完整');
+ if(gains.length)info.push('增收最多 <strong>'+gains[0].label+'</strong> '+delta(gains[0].diff)+' '+unit);
+ if(losses.length)info.push('减少最多 <strong>'+losses[0].label+'</strong> '+delta(losses[0].diff)+' '+unit);
+ return info.map(v=>'<span>'+v+'</span>').join('');
+}
+function monthlyPanel(report,metric=0,month=0){
+ const {monthly,combined,period,store}=report;
+ const fmt=store?v=>v==null?'—':(v/100).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2}):amount;
+ const delta=store?v=>v==null?'—':'<span class="delta '+(v>=0?'positive':'negative')+'">'+(v>0?'+':'')+fmt(v)+'</span>':moneyChange;
+ const unit=store?'元':'万元';
+ const title=escapeStore(combined.label);
+ const selected=monthly[month-1],analysis=monthlyAnalysis(report,metric);
+ const data=selected?displayNames.map((label,i)=>({label,current:selected.cur[i],prior:selected.prev?.[i],diff:difference(selected.cur[i],selected.prev?.[i])})):analysis.rows;
+ const max=Math.max(1,...data.flatMap(m=>[m.current,m.prior??0]));
+ const bar=v=>'<i style="width:'+Math.max(0,v/max*100)+'%"></i>';
+ const values=m=>[m.label+(m.flag?'<small class="store-flag">'+m.flag+'</small>':''),fmt(m.current),fmt(m.prior),delta(m.diff),change(m.current,m.prior),
+  '<div class="annual-bars" aria-hidden="true">'+bar(m.current)+(m.prior!=null?bar(m.prior):'')+'</div>'];
+ const current=combined.cur[metric],prior=combined.prev?.[metric];
+ const totalRow=selected?'':tableRow(['累计',fmt(current),fmt(prior),delta(difference(current,prior)),change(current,prior),''],'total');
+ const single=selected?(selected.prev&&selected.cur[0]!=null?(selected.flag?selected.flag+' · ':'')+'云店增量较去年同期 '+delta(selected.cur[0]-selected.prev[0])+(store?' 元':' 万')+'，同比 '+change(selected.cur[0],selected.prev[0]):'同期记录不完整，暂不计算同比。'):'';
+ return `<div class="panel-head"><div><h2>${title} · 月度同比分析</h2><p>2026年${selected?.label||period} 对比 2025年同期 · 单位为${unit}</p></div>
+ <select id="yoy-month" aria-label="查看月份">${option(0,'全部月份',!selected)}${monthly.map((m,i)=>option(i+1,m.label,i+1===month)).join('')}</select></div>
+ ${selected?'':`<div class="yoy-switch" role="group" aria-label="月度对比指标">${displayNames.map((label,i)=>`<button type="button" data-yoy-metric="${i}" aria-pressed="${metric===i}">${label}</button>`).join('')}</div>`}
+ <div class="yoy-summary" aria-live="polite">${selected?single:highlights(analysis,delta,store?'元':'万')}</div>
+ <div class="table-scroll"><table aria-label="${title}${selected?.label||displayNames[metric]}同比明细">
+ ${tableHead([selected?'指标':'月份','2026年','2025年','增减额','同比','<div class="annual-legend"><span>2026年</span><span>2025年</span></div>'])}
+ <tbody>${data.map(m=>tableRow(values(m))).join('')}${totalRow}</tbody></table></div>
+ <p class="annual-note">${selected?'同一笔明细可能计入多个分项，云店增量只计一次。':'各月独立统计，增减额按本期减去年同期计算。选择单个月份可查看三项业绩的同比。'}${report.count===12&&(!selected||month===12)?'12月两年均统计至'+report.dec.day+'日。':''}${store?'无订单按 0 元计，去年同期为 0 时不计算同比。':''}${store&&report.count===12&&(combined.cur[1]==null||combined.prev?.[1]==null)?'12月门店分项数据不完整，缺失项与对应累计显示为 —。':''}</p>`;
+}
+const monthHeads=['月份',...displayNames.flatMap(n=>['2026年'+n,'2025年'+n,n+'同比',n+'增减额'])];
+function storeCards({store,combined:r,period,comparable},card){
+ const current=r.cur[0],prior=r.prev?.[0],diff=difference(current,prior);
+ const note=comparable?(prior===0?'同期为零，无法计算同比':'按未舍入金额计算'):'门店数据不完整';
+ return `<div class="annual-shop-context"><span>${shortName(store.r)} · ${escapeStore(store.name)} · ${escapeStore(store.id)}</span><button type="button" id="back-to-region">返回汇总</button></div>
+ <div class="metrics-grid">${card('累计增量',amount(current),'万','2026年 '+period,'teal','trend')}${card('同期增量',amount(prior),'万','2025年同期','blue','calendar')}${card('增减额',moneyChange(diff),'万','本期减去年同期','teal','chart')}${card('累计同比',change(current,prior),'',note,'violet','trend')}</div>`;
+}
+function renderAnnual(report,card,metric=0,month=0){
+ const {rows,combined:r,period,count,dec,region,comparable}=report;
+ const gap=r.target-r.cur[0], pct=ratio(r.cur[0],r.target);
+ const displayed=region==='all'?[...rows,r]:rows;
+ return `<div class="annual-page"><div class="filters">
+ <label>累计期间<select id="annual-month">${Array.from({length:11},(_,i)=>option(i+1,i?('1—'+(i+1)+'月'+(i===10?'（月结）':'')):'1月',count===i+1)).join('')}${dec.available?option(12,'含12月 · 截至12月'+dec.day+'日',count===12):''}</select></label>
+ <label>区域<select id="annual-region">${option('all','直营合计（8个区域）',region==='all')}${REGIONS.map(k=>option(k,shortName(k),k===region)).join('')}</select></label>
+ ${storePicker(report,amount,change)}
+ <span class="period-note">2026年${period} · 金额单位为万元</span></div>
+ ${report.store?storeCards(report,card):`<div class="metrics-grid">${card('累计增量',amount(r.cur[0]),'万',r.label+' · '+period,'teal','trend')}${card('年度目标',amount(r.target),'万',gap>=0?'还差 '+amount(gap)+' 万':'已超额 '+amount(-gap)+' 万','blue','chart')}${card('年度达成率',rate(pct),'','<div class="annual-track"><i style="width:'+Math.max(0,Math.min(100,pct*100))+'%"></i></div>','teal','check')}${card('累计同比',rate(growth(r.cur[0],r.prev?.[0])),'',comparable?'同期 '+amount(r.prev[0])+' 万':'同期数据不完整','violet','calendar')}</div>`}
+ ${!dec.available&&dec.day?'<p class="annual-alert">12月记录缺少部分日期，补齐后可查看含12月的累计业绩。</p>':''}
+ <section class="panel yoy-panel" id="monthly-yoy">${monthlyPanel(report,metric,month)}</section>
+ ${report.store?'':`<section class="panel"><div class="panel-head"><div><h2>区域年度完成情况</h2><p>距目标差额为负表示已超额。向右滑动查看分项同比和占比。</p></div></div>
+ <div class="table-scroll"><table>${tableHead(cols)}<tbody>${displayed.map(x=>tableRow(regionValues(x,amount,rate,change),x===r?'total':'')).join('')}</tbody></table></div>
+ <p class="annual-note">各分项占比按累计增量计算。同一笔明细可能命中多个分项，累计增量只计一次。</p></section>`}
+ <p class="annual-note">年度目标与 1—11 月业绩来自当前报表。${count===12?'12月取自工作台订单，按相同截止日对比。':'当前未计入12月。'}</p></div>`;
+}
+function annualCsv(report){
+ const {rows,combined,monthly,period,region}=report;
+ const yuan=v=>v==null?'':(v/100).toFixed(2);
+ const out=[['26年年度增量业绩',period,report.store?'门店 '+combined.label:combined.label,'金额单位为元'],
+ ...(report.store?[[shortName(report.store.r),'门店编号 '+report.store.id,'累计增量',yuan(combined.cur[0]),'同期增量',yuan(combined.prev?.[0]),'累计同比',rate(growth(combined.cur[0],combined.prev?.[0]))]]:[cols,
+ ...(region==='all'?[...rows,combined]:rows).map(r=>regionValues(r,yuan,rate,(a,b)=>rate(growth(a,b))))]),
+ [],[...monthHeads,'核对说明'],...monthly.map(m=>[m.label,...keys.flatMap((_,i)=>[yuan(m.cur[i]),yuan(m.prev?.[i]),rate(growth(m.cur[i],m.prev?.[i])),yuan(difference(m.cur[i],m.prev?.[i]))]),m.flag])];
+ return '\ufeff'+out.map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+}
+
+
+return {decemberStatus,annualReport,monthlyAnalysis,monthlyPanel,renderAnnual,annualCsv};})();
+lib['app']=(()=>{
+const {bindStorePicker}=lib['annual-stores'];
+const {monthlyPanel}=lib['annual'];
+const {annualReport, annualCsv, renderAnnual}=lib['annual'];
+const {REGIONS,METRICS,shortName,summary,aggregateSheets,validateBackup}=lib['core'];
+const {hydrateStores}=lib['stores'];
+const {orderRanges,orderCoverage,mergeOrderData}=lib['order-import'];
+const {renderStores,storeExport}=lib['store-ui'];
+const {aggregateProducts,isProductWorkbook}=lib['products'];
+const {productShareExport}=lib['product-shares'];
+const {renderProducts,productExport,filteredProducts}=lib['product-ui'];
+const isOwner=false;const $=s=>document.querySelector(s);const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const icon=(name)=>{const p={grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',chart:'M4 20V4 M4 20h17 M8 16v-5 M13 16V7 M18 16V3',trend:'M3 17l6-6 4 3 8-10 M15 4h6v6',upload:'M12 16V3 M7 8l5-5 5 5 M4 16v5h16v-5',settings:'M4 6h16 M4 12h16 M4 18h16 M8 3v6 M16 9v6 M10 15v6',download:'M12 3v13 M7 11l5 5 5-5 M4 17v4h16v-4',calendar:'M4 5h16v16H4z M8 3v4 M16 3v4 M4 10h16',check:'M5 12l4 4L19 6',arrow:'M7 17L17 7 M7 7h10v10',clock:'M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0',box:'M3 7l9-4 9 4-9 4z M3 7v10l9 4 9-4V7 M12 11v10'}[name]||'';return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${p}"/></svg>`;};
+const money=v=>(v/1000000).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});const amount=v=>(v/100).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});const pct=v=>v==null?'—':(v*100).toFixed(1)+'%';const growth=(a,b,covered=true)=>covered&&b!==0?a/b-1:null;const delta=v=>v==null?'<span class="muted">暂无同比</span>':`<span class="delta ${v>=0?'positive':'negative'}">${v>0?'+':''}${pct(v)}</span>`;
+let state=data,storageOk=true,view=location.hash==='#annual'?'annual':'overview',region='all',productQuery='',productGroup='category',storeQuery='';
+let latest=state.records.map(r=>r.date).sort().at(-1),period=latest.slice(0,7),day=+latest.slice(8);
+let annualMonth=11,annualRegion='all',annualStore='',yoyMetric=0,yoyMonth=0;
+const annualView=()=>annualReport(state,annualMonth,annualRegion,annualStore);
+const routes={overview:['经营总览','grid'],regions:['区域业绩','chart'],annual:['26年年度增量业绩','calendar'],products:['商品分析','box'],trends:['每日趋势','trend'],data:['数据管理','upload'],settings:['目标与口径','settings'],access:['分享工作台','check']};if(!isOwner){delete routes.data;delete routes.settings;delete routes.access;}
+function toast(text){$('#toast').textContent=text;$('#toast').classList.add('visible');clearTimeout(toast.t);toast.t=setTimeout(()=>$('#toast').classList.remove('visible'),4500);}
+function activeRecords(){return view==='products'?(state.products?.records||[]):state.records;}
+function ensurePeriod(){const dates=activeRecords().map(r=>r.date).sort();if(!dates.length)return;const last=dates.at(-1);if(!dates.some(d=>d.startsWith(period)))period=last.slice(0,7);day=Math.min(day,periodMax(period));}
+function periodMax(p){return Math.max(...activeRecords().filter(r=>r.date.startsWith(p)).map(r=>+r.date.slice(8)),1);}
+function metricCard(label,value,unit,note,tone,ic){return `<article class="metric ${tone||''}"><div class="metric-top"><span>${label}</span><i>${icon(ic||'chart')}</i></div><div class="metric-value">${value}<small>${unit||''}</small></div><div class="metric-note">${note}</div></article>`;}
+function coverageNotice(){const c=orderCoverage(state.records,period);return c.missing.length?`<div class="warning" role="status">订单数据缺少 ${c.missing.map(d=>+d.slice(8)+'日').join('、')} 的记录。当前累计及同比可能不完整，请补齐相应日期的完整明细。</div>`:'';}
+function controls(){const months=[...new Set(activeRecords().map(r=>r.date.slice(0,7)))].sort().reverse();return `${view==='products'?'':coverageNotice()}<div class="filters"><label>统计月份<select id="period">${months.map(p=>`<option ${p===period?'selected':''}>${p}</option>`).join('')}</select></label><label>数据截止日<input aria-label="数据截止日" id="cutoff" type="date" min="${period}-01" max="${period}-${String(periodMax(period)).padStart(2,'0')}" value="${period}-${String(day).padStart(2,'0')}"></label><label>区域<select id="region"><option value="all">直营合计（8个区域）</option>${REGIONS.map(r=>`<option value="${r}" ${r===region?'selected':''}>${shortName(r)}</option>`).join('')}</select></label><span class="period-note">${view==='products'?`商品期间 ${period}-01 至 ${period}-${String(day).padStart(2,'0')}`:`同比 ${+period.slice(0,4)-1}年${+period.slice(5)}月1—${day}日`}</span></div>`;}
+function trendChart(){const a=[],b=[],covered=summary(state,period,day,region).covered;for(let i=1;i<=day;i++){const sumDay=(year)=>state.records.filter(r=>r.date===`${year}-${period.slice(5)}-${String(i).padStart(2,'0')}`&&(region==='all'?REGIONS.includes(r.region):r.region===region)).reduce((v,r)=>v+r.increment,0);a.push(sumDay(+period.slice(0,4)));b.push(sumDay(+period.slice(0,4)-1));}const max=Math.max(...a,...(covered?b:[]),10000)*1.15;const coords=(vals)=>vals.map((v,i)=>`${60+(i/Math.max(day-1,1))*850},${215-v/max*170}`).join(' ');const labels=[0,.5,1].map(f=>`<line x1="60" x2="920" y1="${215-f*170}" y2="${215-f*170}" stroke="#e4ecee"/><text x="45" y="${220-f*170}" text-anchor="end" fill="#7a8c94" font-size="14">${(f*max/1000000).toFixed(1)}</text>`).join('');return `<div class="chart-legend"><span><i class="legend-dot"></i>${period.slice(0,4)}年</span><span><i class="legend-dot prior"></i>${+period.slice(0,4)-1}年${covered?'':'（同期数据不足）'}</span><span class="muted">单位：万元</span></div><svg class="line-chart" viewBox="0 0 950 260" role="img" aria-label="按天对比两年增量业绩">${labels}${covered?`<polyline points="${coords(b)}" fill="none" stroke="#a6b7c1" stroke-width="3" stroke-dasharray="6 6"/>`:''}<polyline points="${coords(a)}" fill="none" stroke="#087e72" stroke-width="3.5"/>${a.map((v,i)=>`<circle cx="${60+i/Math.max(day-1,1)*850}" cy="${215-v/max*170}" r="4" fill="#087e72"><title>${+period.slice(5)}月${i+1}日：${money(v)}万元；去年${covered?money(b[i])+'万元':'暂无数据'}</title></circle>${day<12||i%Math.ceil(day/10)===0||i===day-1?`<text x="${60+i/Math.max(day-1,1)*850}" y="246" text-anchor="middle" font-size="14" fill="#7a8c94">${i+1}日</text>`:''}`).join('')}</svg>`;}
+function ranking(){const rows=REGIONS.map(r=>({region:r,...summary(state,period,day,r)})).sort((a,b)=>b.cur.increment-a.cur.increment);return `<div class="rank-list">${rows.map((r,i)=>`<button class="rank-row" data-region="${r.region}" aria-label="查看${r.region}"><span class="rank-index ${i<3?'top':''}">${i+1}</span><span class="rank-label">${shortName(r.region)}</span><span class="rank-track"><i style="width:${Math.max(1,r.cur.increment/Math.max(rows[0].cur.increment,1)*100)}%"></i></span><strong>${money(r.cur.increment)}<small>万</small></strong>${delta(r.growth)}</button>`).join('')}</div>`;}
+function overview(){const m=summary(state,period,day,region),gap=m.attainment==null?null:m.attainment-m.time;return `${controls()}<div class="metrics-grid">${metricCard('云店增量业绩',money(m.cur.increment),'万',`${m.cur.incrementRows.toLocaleString()} 条增量明细`,'teal','chart')}${metricCard('云店销售',money(m.cur.sales),'万','商品实收金额 − 售后金额','blue','box')}${metricCard('目标达成率',pct(m.attainment),'',m.target==null?'本月目标未设置':`月度目标 ${money(m.target)} 万`,'amber','check')}${metricCard('月度时间进度',pct(m.time),'',`${day} / ${m.daysInMonth} 天，按数据截止日`,'violet','clock')}${metricCard('商家配送业绩',money(m.cur.delivery),'万',`同期 ${m.covered?money(m.prior.delivery)+'万':'—'}　${delta(growth(m.cur.delivery,m.prior.delivery,m.covered))}`,'','box')}${metricCard('非营业时间业绩',money(m.cur.offhours),'万',`同期 ${m.covered?money(m.prior.offhours)+'万':'—'}　${delta(growth(m.cur.offhours,m.prior.offhours,m.covered))}`,'','clock')}${metricCard('有效自提业绩',money(m.cur.pickup),'万',`同期 ${m.covered?money(m.prior.pickup)+'万':'—'}　${delta(growth(m.cur.pickup,m.prior.pickup,m.covered))}`,'','check')}${metricCard('增量同比',m.growth==null?'—':`${m.growth>0?'+':''}${pct(m.growth)}`,'',m.covered?`去年同期 ${money(m.prior.increment)} 万`:'缺少覆盖截止日的去年同期数据',m.growth<0?'red':'teal','trend')}</div><div class="two-columns"><section class="panel"><div class="panel-head"><div><h2>区域增量业绩</h2><p>按业绩排序，点击区域查看</p></div><button class="text-button" data-view="regions">查看明细</button></div>${ranking()}</section><section class="panel progress-panel"><div class="panel-head"><div><h2>月度目标进度</h2><p>${region==='all'?'8个目标区域合计':shortName(region)}</p></div></div><div class="big-progress"><strong>${pct(m.attainment)}</strong><span>目标达成率</span></div><div class="goal-track"><i style="width:${Math.max(0,Math.min(100,(m.attainment||0)*100))}%"></i><b style="left:${m.time*100}%" title="月度时间进度 ${pct(m.time)}"></b></div><div class="progress-key"><span>实际达成</span><span>时间进度 ${pct(m.time)}</span></div><div class="progress-message">${gap==null?'请设置本月目标':`${gap>=0?'领先':'落后'}时间进度 <strong>${Math.abs(gap*100).toFixed(1)}</strong> 个百分点`}</div><dl><div><dt>月度目标</dt><dd>${m.target==null?'未设置':money(m.target)+' 万'}</dd></div><div><dt>距离目标</dt><dd>${m.target==null?'—':money(Math.max(0,m.target-m.cur.increment))+' 万'}</dd></div><div><dt>本月剩余</dt><dd>${m.daysInMonth-day} 天</dd></div></dl><div class="subtle-note">时间进度为日历天数参考，不代表每日销售均匀分布。</div></section></div><section class="panel"><div class="panel-head"><div><h2>每日增量趋势</h2><p>本月与去年同期，按支付日期统计</p></div><button class="text-button" data-view="trends">查看每日数据</button></div>${trendChart()}</section><p class="footnote">商配、非营业时间、有效自提分项允许重叠；云店增量业绩已按三项条件去重。</p>`;}
+const columns=['区域','增量目标','云店增量','目标达成率','月度时间进度','云店同期增量','增量同比','云店销售','商配业绩','25年商配业绩','商配同比','非营业业绩','25年非营业业绩','非营业同比','有效自提','25年有效自提','自提同比'];
+function tableValues(r,m=summary(state,period,day,r)){return [r==='all'?'直营合计':shortName(r),m.target==null?'未设置':money(m.target),money(m.cur.increment),pct(m.attainment),pct(m.time),m.covered?money(m.prior.increment):'—',m.growth,money(m.cur.sales),money(m.cur.delivery),m.covered?money(m.prior.delivery):'—',growth(m.cur.delivery,m.prior.delivery,m.covered),money(m.cur.offhours),m.covered?money(m.prior.offhours):'—',growth(m.cur.offhours,m.prior.offhours,m.covered),money(m.cur.pickup),m.covered?money(m.prior.pickup):'—',growth(m.cur.pickup,m.prior.pickup,m.covered)];}
+function regionTable(){
+ const show=region==='all'?[...REGIONS,'all']:[region];
+ const rows=show.map(r=>{
+  const m=summary(state,period,day,r);
+  const cells=tableValues(r,m).map((v,i)=>{
+   if(i===0)return `<th scope="row">${esc(v)}</th>`;
+   if(i===3&&m.attainment!=null){
+    const behind=m.attainment<m.time;
+    const status=behind?'低于月度时间进度':'达到或超过月度时间进度';
+    return `<td><span class="delta ${behind?'negative':'positive'}" title="${status}" aria-label="目标达成率 ${esc(v)}，${status}">${esc(v)}</span></td>`;
+   }
+   return `<td>${[6,10,13,16].includes(i)?delta(v):esc(v)}</td>`;
+  }).join('');
+  return `<tr class="${r==='all'?'total':''}">${cells}</tr>`;
+ });
+ return `<div class="table-scroll"><table><thead><tr>${columns.map(c=>`<th>${esc(c.replace('25年',`${+period.slice(0,4)-1}年`))}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+}
+function regions(){return `${controls()}<section class="panel"><div class="panel-head"><div><h2>区域业绩同比表</h2><p>金额单位为万元 · 比例按未舍入金额计算</p></div><button class="button" data-export>${icon('download')} 导出表格</button></div>${regionTable()}<p class="footnote inset">直营合计只包含8个目标区域，不含 SMALL 与未匹配。横向滚动查看所有业绩分项。</p></section>${renderStores(state,period,day,region,storeQuery)}`;}
+function trends(){return `${controls()}<section class="panel"><div class="panel-head"><div><h2>每日增量趋势</h2><p>${shortName(region==='all'?'直营合计':region)}</p></div></div>${trendChart()}</section><section class="panel"><div class="panel-head"><h2>每日明细</h2></div><div class="table-scroll"><table class="daily-table"><thead><tr><th>日期</th><th>本年增量（万元）</th><th>去年增量（万元）</th><th>同比</th><th>本月累计（万元）</th></tr></thead><tbody>${Array.from({length:day},(_,i)=>{const today=summary(state,period,i+1,region),priorDay=i?summary(state,period,i,region):null,a=today.cur.increment-(priorDay?.cur.increment||0),b=today.prior.increment-(priorDay?.prior.increment||0);return `<tr><th>${+period.slice(5)}月${i+1}日</th><td>${money(a)}</td><td>${today.covered?money(b):'—'}</td><td>${delta(growth(a,b,today.covered))}</td><td>${money(today.cur.increment)}</td></tr>`;}).join('')}</tbody></table></div></section>`;}
+function render(){const greeting=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(new Date());$('#app').innerHTML=`<aside class="sidebar"><div class="brand"><span class="brand-mark">${icon('grid')}</span><div><strong>云店工作台</strong><small>巴拉巴拉 · 零售运营</small></div></div><div class="nav-caption">经营管理</div><nav>${Object.entries(routes).map(([k,[label,ic]])=>`<button data-view="${k}" class="nav-item ${view===k?'active':''}" ${view===k?'aria-current="page"':''}>${icon(ic)}<span>${label}</span></button>`).join('')}</nav><div class="sidebar-bottom"><div class="small-brand">BALABALA</div><p>把每天的经营，看清楚。</p><div class="local-status">${icon(storageOk?'check':'clock')} ${isOwner?'管理者 · 导入后请发布':'试运行 · 仅本机查看'}</div></div></aside><div class="workspace"><header class="topbar"><div><strong>${demo?'模拟数据 · 试运行':'本机报表 · 只读'}</strong><p>${greeting}</p></div><div class="top-actions"><input type="file" id="local-file" accept=".json,application/json" hidden><button class="button primary" id="local-open">打开本机报表</button></div></header><main><div class="page-heading"><div><span class="eyebrow">云店经营 / ${routes[view][0]}</span><h1>${routes[view][0]}</h1><p>${{overview:'增量、目标、同比，集中看清每一天的经营表现。',annual:'按区域查看年度目标、累计增量与去年同期表现。',regions:'同一统计口径，对照区域目标与去年同期。',products:'聚焦8个二级渠道，从商品结构与款号看增量零售额。',trends:'按日查看增量变化，回溯每天的销售表现。',data:'导入新版数据、查看覆盖范围、备份当前工作台。',settings:'维护每月目标，保持所有报表的口径一致。',access:'复制链接，分享已发布的经营报表。'}[view]}</p></div><div class="asof">${icon('calendar')}<div><span>${view==='annual'?'当前累计期间':'最新数据截至'}</span><strong>${view==='annual'?annualView().period:view==='products'?(state.products?.records.map(r=>r.date).sort().at(-1)||'未导入'):latest}</strong></div></div></div>${({overview,regions,annual:()=>renderAnnual(annualView(),metricCard,yoyMetric,yoyMonth),products:()=>renderProducts(state,period,day,region,controls,productQuery,productGroup),trends})[view]()}<p class="shared-status">试运行版仅在当前页面读取文件，刷新后恢复模拟数据。</p></main><footer>巴拉巴拉云店工作台 <span>数据截止日与打开日期不同，请以页面统计期间为准。</span></footer></div><dialog id="import-dialog"></dialog>`;bind();}
+function bindMonthlyPanel(){
+ const panel=$('#monthly-yoy');
+ const refresh=focus=>{
+  panel.innerHTML=monthlyPanel(annualView(),yoyMetric,yoyMonth);
+  bindMonthlyPanel();
+  panel.querySelector(focus)?.focus({preventScroll:true});
+ };
+ $('#yoy-month').onchange=e=>{yoyMonth=Number(e.target.value);refresh('#yoy-month');};
+ panel.querySelectorAll('[data-yoy-metric]').forEach(button=>button.onclick=()=>{
+  yoyMetric=Number(button.dataset.yoyMetric);
+  refresh('[aria-pressed="true"]');
+ });
+}
+document.addEventListener('pointerdown',lastListener=e=>{
+ const picker=$('#annual-store');
+ if(picker?.open&&!picker.contains(e.target))picker.open=false;
+});
+function oneAnnualFilter(selector,update){$(selector).onchange=e=>{update(e.target.value);render();};}
+function bind(){if(!isOwner)document.querySelectorAll('[data-export],#export-stores,[data-product-share-export]').forEach(el=>el.remove());if(view==='annual'){bindMonthlyPanel();oneAnnualFilter('#annual-month',v=>{annualMonth=Number(v);yoyMonth=0;});oneAnnualFilter('#annual-region',v=>{annualRegion=v;annualStore='';});
+ const chooseStore=k=>{annualStore=k;render();$('#annual-store summary')?.focus({preventScroll:true});};
+ bindStorePicker($('#annual-store'),chooseStore);
+ if($('#back-to-region'))$('#back-to-region').onclick=()=>chooseStore('');
+}
+$('#local-open').onclick=()=>$('#local-file').click();$('#local-file').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{if(file.size>40000000)throw Error();const pack=JSON.parse(await file.text());start({...pack,demo:false})}catch{toast('请使用工作台专用 JSON 报表文件。');e.target.value=''}};document.querySelectorAll('[data-view]').forEach(el=>el.onclick=()=>{view=el.dataset.view;if(view==='annual'||location.hash==='#annual')location.hash=view==='annual'?'annual':'';ensurePeriod();render();window.scrollTo(0,0);});document.querySelectorAll('[data-region]').forEach(el=>el.onclick=()=>{region=el.dataset.region;storeQuery='';view='regions';render();});if($('#period'))$('#period').onchange=e=>{period=e.target.value;day=periodMax(period);render();};if($('#cutoff'))$('#cutoff').onchange=e=>{if(!e.target.value.startsWith(period)||+e.target.value.slice(8)>periodMax(period)||+e.target.value.slice(8)<1){toast('请选择已载入数据范围内的日期');render();return;}day=+e.target.value.slice(8);render();};if($('#region'))$('#region').onchange=e=>{region=e.target.value;storeQuery='';render();};
+ if($('#store-search'))$('#store-search').onsubmit=e=>{e.preventDefault();storeQuery=$('#store-query').value.trim();render();};if($('#clear-store-search'))$('#clear-store-search').onclick=()=>{storeQuery='';render();};
+
+ document.querySelectorAll('[data-product-region]').forEach(el=>el.onclick=()=>{region=el.dataset.productRegion;render();});if($('#product-group'))$('#product-group').onchange=e=>{productGroup=e.target.value;render();};if($('#product-search'))$('#product-search').onsubmit=e=>{e.preventDefault();productQuery=$('#product-query').value.trim();render();};
+}
+render();
+return {};})();
+
+}
+start(simulate(lib.core.REGIONS));</script></body></html>
