@@ -1,0 +1,41 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>千年知己 · 你像哪位历史人物？</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:560px;padding:20px 14px;background:linear-gradient(145deg,#ede9fa,#faf5ec) fixed;color:#29253f;font:16px/1.7 system-ui;text-align:center}header,small,b{color:#594699}header{letter-spacing:4px;margin:12px}em{background:#594699;color:white;font:bold 20px serif;border-radius:9px;padding:6px 5px 6px 9px}main{background:#fffdf8;border-radius:24px;padding:26px 6%;box-shadow:0 14px 45px #44307814}h1,h2{font-family:SimSun,serif;line-height:1.45}h1{font-size:clamp(30px,8vw,42px);margin:14px 0}p,footer{color:#726c81;font-size:14px}button,article{display:block;width:100%;border:1px solid #e2dbed;background:white;color:inherit;padding:14px;margin:12px auto;border-radius:14px;font:inherit;text-align:left}button{cursor:pointer;touch-action:manipulation}button:hover,article,.sel{background:#f3effc}button.primary{background:#554196;color:white;text-align:center;font-weight:bold;letter-spacing:2px}button.flat{background:none;text-align:center;border:none;color:#594699}i{display:block;height:7px;border-radius:12px;background:#eae5f2;overflow:hidden}u{display:block;height:100%;background:#7962bb}section{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:left;font-size:14px}footer{margin:18px;font-size:12px}svg{width:100%}
+</style><header><em>史</em> 千年知己</header><main id="box" aria-live="polite">
+<small>历史人物趣味测试</small><h1>穿越千年，<br>你像哪位历史人物？</h1>
+<svg viewBox="0 0 400 185" aria-hidden="true"><defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#9383ba"/><stop offset="1" stop-color="#fffdf8"/></linearGradient></defs><circle cx="250" cy="70" r="50" fill="#f4cfab"/><path fill="#ded8ed" d="M0 124L88 61 111 74 156 32 265 121 335 72 400 113V155H0"/><path fill="url(#g)" d="M0 86L44 66 101 110 129 94 201 146 300 99 324 110 400 50V180H0"/><path fill="#584976" d="M0 116Q45 96 117 155L0 168M400 103L282 157 400 148M165 151h65l-14 7h-42M193 150v-44q-18 30-18 43M193 109l14 34h-14"/><path stroke="#584976" fill="none" d="M80 34q9 0 13 7q4-9 14-10M110 21l8 4 7-7M132 165h102m-42 7h62"/></svg>
+答完十二道题，读一封写给你的信。<p>约 2 分钟 · 8 位人物 · 3 页专属报告</p><button class="primary" onclick="start()">开始测试　→</button><small>不用懂历史，凭第一反应选就好</small></main><footer>答案仅在本页计算 · 仅供娱乐，不构成心理测评或史实评价</footer>
+<script>
+const qs=`渡口只剩一班船，同伴还没到。|2留下陪他等明早的船|1和船家商量稍等片刻|0按约定出发，留下口信|6打听他最后出现的地方
+城里要办灯会，你想领哪份差事？|3核算灯油和银两|4设计会转的走马灯|7带队巡夜，照看火烛|5找个角落摆自己的小摊
+好友在诗会上被人误解，你会？|6先找出引起误会的那句诗|2陪他出去透透气|1当众讲清诗的原意|7陪他去找主办人讨个说法
+接手一间闲置茶楼，你想怎样用它？|4白天卖茶，晚上演戏|0立刻定下开张日子|5只在自己喜欢的日子营业|3先算清每月要卖多少茶
+山雨将至，队伍在岔路口争执。|7自己走在前面探路|0选最近的驿站，马上动身|3清点干粮和雨具|2问问最累的人还能走多远
+书院送你一卷空白册页，你会写什么？|5只给自己看的随笔|6街头巷尾的奇闻疑点|4从没见过的机关图|1一封希望传遍全城的信
+亲友错过报名期限，来找你帮忙。|1替他说明迟到的缘由|3查清下一次报名日期|2先听他说完这段委屈|5说明自己的界限，婉拒说情
+河上的木桥坏了，村里急着过河。|6找出断裂的原因|7接下临时摆渡的活|0马上封桥，引人绕路|4用竹筏搭一座浮桥
+庆功宴上，众人邀你留任。|5回山里过想要的生活|7再留一季，带好接手的人|1借机说出自己的主张|0当场接印，定下新目标
+你在集市遇到一位失意的手艺人。|2坐下来听他聊聊|4提议把手艺做成新玩具|6观察客人为何只看不买|3帮他算一笔成本账
+远方来信，邀你同行一年。|0趁春风正好，即刻启程|6弄清沿途风土再回复|5独自走一条更喜欢的路|7先安顿好家中事务
+离开小城前，你最想留下什么？|3一本人人能用的农时历|1一首能唱很多年的歌|4一架省力的水车|2给每位朋友的手写信`.split('\n').map(x=>x.split('|'))
+const data=`决断|霍去病|西汉 · 将领|果敢行动|你愿意在众人犹豫时先迈出一步|拍板前，给意见不同的人一分钟。|出发的勇气，也容得下片刻停留。
+表达|苏轼|北宋 · 文学家|旷达直言|你善于把心里的话说给别人听|说完自己的想法，问一句“你怎么看”。|你的声音，能让沉默的席间有了回响。
+共情|杜甫|唐代 · 诗人|温厚体察|你很容易留意到人群里落单的那个人|陪别人之前，先看看自己还有多少精力。|愿你递出的那盏灯，也照亮回家的路。
+经营|管仲|春秋 · 政治家|稳健筹划|你习惯把远大的心愿拆成可行的小事|给明天的计划留一段空白。|你认真打理的日常，也在托住远方。
+开创|张衡|东汉 · 科学家|巧思探索|你喜欢试试旧东西还能有什么新用法|挑一个点子，今天先做个小样。|一个小小的好奇，也值得郑重以待。
+独立|孙尚香|三国 · 孙夫人（通俗称呼）|爽利自主|你重视自己做选择的自由|拒绝时说清自己的需要，也给对方回应的机会。|有自己的主见，也值得被认真倾听。
+洞察|李清照|宋代 · 词人|细腻敏锐|你常从细节里读出别人略过的意思|把猜测写成一个问题，找当事人核实。|看得细的人，也可以偶尔让远山朦胧。
+担当|花木兰|乐府传说 · 文学形象|坚韧守护|你愿意在别人需要时接过重担|下次接活时，说清哪一部分需要帮手。|有人与你并肩时，也请放松肩膀。`.replace('花木兰|乐府传说 · 文学形象','秦良玉|明代 · 将领').split('\n').map(x=>x.split('|'))
+let a=[],n=0
+function show(s){box.innerHTML=s;scrollTo(0,0)}
+function start(){a=[];n=0;ask()}
+function ask(){let [q,...opts]=qs[n];show('<small>第 '+(n+1)+' 题 / 12</small><i><u style="width:'+((n+1)/12*100)+'%"></u></i><h2>'+q+'</h2>'+opts.map((o,j)=>'<button class="'+(a[n]===o?'sel':'')+'" onclick="pick('+j+')"><b>'+'ABCD'[j]+'　</b>'+o.slice(1)+'</button>').join('')+(n?'<button class="flat" onclick="n--;ask()">← 上一题</button>':''))}
+function pick(j){a[n]=qs[n][j+1];if(++n===12)report(0);else ask()}
+function report(p){
+let s=data.map((_,i)=>a.filter(o=>+o[0]===i).length),order=s.map((_,i)=>i).sort((i,j)=>s[j]-s[i]||a.findIndex(o=>o[0]==i)-a.findIndex(o=>o[0]==j)),k=order[0],d=data[k],e=data[order[1]],ids=order.flatMap(i=>a.map((o,j)=>o[0]==i?j:-1).filter(j=>j>=0).slice(0,2)).slice(0,3)
+show('<small>专属档案　0'+(p+1)+' / 03</small>'+[
+'<h1>'+d[1]+'</h1>'+d[2]+'<p><b>'+d[3]+'型 · 趣味契合指数 '+Math.round(100*s[k]/6)+'%</b></p><article>'+d[6]+'</article><h3>八维选择倾向</h3><section>'+s.map((v,i)=>'<div>'+data[i][0]+'　'+v+'/6<i><u style="width:'+v/6*100+'%"></u></i></div>').join('')+'</section><p>每项有 6 次出现机会，指数取最高项的选中比例。并列时优先取先选的项。仅反映本次偏好。</p>',
+'<h2>为什么会想到'+d[1]+'？</h2>'+d[4]+'，同时'+e[4]+'。<p>人物取自历史与通俗形象，配对为趣味创作。</p>'+ids.map(j=>'<article><b>第 '+(j+1)+' 题 · '+data[a[j][0]][0]+'</b><br>'+qs[j][0]+'<br>你选了「'+a[j].slice(1)+'」。'+data[a[j][0]][4]+'。</article>').join(''),
+'<h2>把这份力量留给自己</h2><article><b>给你的小建议</b><br>'+d[5]+'</article><article><b>也请照顾自己</b><br>'+e[5]+'</article><h3>写给你的三句话</h3>'+[d[6],e[6],'你和'+d[1]+'有相似的一面，下一章由你自己写。'].map(t=>'<article>'+t+'</article>').join('')
+][p]+'<button class="primary" onclick="'+(p===2?'start()':'report('+(p+1)+')')+'">'+['查看作答亮点 →','拆开专属寄语 →','再测一次'][p]+'</button><button class="flat" onclick="'+(p?'report('+(p-1)+')':'n=11;ask()')+'">'+(p?'上一页':'返回修改答案')+'</button>')}
+</script></html>
