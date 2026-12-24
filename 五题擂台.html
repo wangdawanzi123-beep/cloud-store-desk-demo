@@ -1,0 +1,63 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>五题擂台 · 城市知识赛</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#122644;color:#fff8e5;font:16px/1.6 system-ui}main{max-width:520px;margin:auto;padding:22px}header,.row{display:flex;align-items:center;justify-content:space-between}header{font-weight:900;letter-spacing:2px;margin-bottom:24px}small,p{color:#b5c9df;font-size:14px}strong{color:#ffdb65}h1{font-size:clamp(42px,12vw,63px);line-height:1.12;letter-spacing:-2px;margin:12px 0}svg{width:35%;transform:rotate(9deg)}button,select,input{font:inherit;font-weight:750;border:none;border-radius:16px;padding:14px;color:#122644;background:#ffda60;cursor:pointer}button{width:100%;margin:7px 0;box-shadow:0 4px #cc9432;font-size:18px}button:active{transform:translateY(3px)}.alt,article{background:#213d61;color:white;border:1px solid #436184;box-shadow:0 3px #0c1a31}article{border-radius:20px;padding:18px;margin:18px 0}select,input{padding:8px;background:#345578;color:white;max-width:55%}input::placeholder{color:#ced9ec}.link{background:none;color:#a9dedb;box-shadow:none;font-size:15px}i,u{display:block;height:7px;border-radius:8px;background:#375470}u{background:#65e4c4}h2{font-size:25px;margin:26px 0}button.opt{text-align:left;padding-left:22px}.yes{background:#76ebc2;box-shadow:none;color:#122644}.no{background:#ff9a93;color:#122644;box-shadow:none}hr{border:0;border-top:1px solid #486485}summary{cursor:pointer}
+</style><main id="app"></main><script>
+const bank=`太阳系中最大的行星是？ 木星 土星 地球 海王星
+哪种动物会用回声定位捕食？ 蝙蝠 松鼠 鸵鸟 猫头鹰
+一副标准围棋棋盘有多少个交叉点？ 361 324 289 400
+《岳阳楼记》的作者是？ 范仲淹 欧阳修 苏轼 王安石
+中国古代的“弱冠”指男子多少岁？ 20岁 15岁 30岁 40岁
+“但愿人长久”下一句是？ 千里共婵娟 明月几时有 何似在人间 月有阴晴圆缺
+世界上面积最大的海洋是？ 太平洋 印度洋 大西洋 北冰洋
+一场马拉松全程是多少公里？ 42.195 40.125 41.295 45.195
+哪种乐器通常有88个琴键？ 钢琴 古筝 小提琴 琵琶
+人体中最大的器官是？ 皮肤 肝脏 心脏 肺
+光从太阳到地球大约需要多久？ 8分钟 8秒 8小时 8天
+成语“纸上谈兵”常与谁联系在一起？ 赵括 白起 韩信 项羽
+哪一种属于哺乳动物？ 海豚 鲨鱼 章鱼 海马
+一公顷等于多少平方米？ 10000 1000 100 100000
+哪个城市被称为“泉城”？ 济南 福州 青岛 重庆
+敦煌莫高窟位于哪个省？ 甘肃 陕西 山西 青海
+我国第一颗人造地球卫星叫？ 东方红一号 神舟一号 天宫一号 嫦娥一号
+“春风又绿江南岸”是谁的诗句？ 王安石 李白 杜甫 白居易
+哪种元素的化学符号是Fe？ 铁 铜 金 银
+下列哪种颜色的可见光波长最长？ 红色 蓝色 绿色 紫色
+哪个数是质数？ 29 21 39 51
+北京故宫始建于哪个朝代？ 明代 清代 宋代 元代
+地球大气中占比最高的是？ 氮气 氧气 二氧化碳 氩气
+“飞流直下三千尺”描写的是哪里？ 庐山 黄山 泰山 华山
+哪座城市坐落在长江与嘉陵江交汇处？ 重庆 武汉 宜昌 南京
+标准足球比赛每队首发几人？ 11 9 10 12
+下列哪种植物属于禾本科？ 竹子 松树 荷花 玫瑰
+《西游记》中谁教孙悟空七十二变？ 菩提祖师 唐僧 太上老君 观音菩萨
+哪种棋有“马走日，象走田”的说法？ 中国象棋 围棋 五子棋 跳棋
+二十四节气中，哪个排在最前？ 立春 春分 雨水 惊蛰
+《清明上河图》的作者是？ 张择端 吴道子 顾恺之 齐白石
+水的化学式是什么？ H₂O CO₂ O₂ H₂
+一个正六边形有几条对角线？ 9 6 12 15
+下面哪个城市是浙江省会？ 杭州 宁波 苏州 温州
+成语“望梅止渴”与哪位人物有关？ 曹操 诸葛亮 刘备 周瑜
+哪颗行星被称为红色星球？ 火星 金星 水星 天王星
+标准羽毛球有多少根羽毛？ 16 12 14 18
+“知否，知否？应是绿肥红瘦”出自谁？ 李清照 辛弃疾 柳永 李煜
+一千克棉花和一千克铁谁质量更大？ 一样大 铁 棉花 无法判断
+《三国演义》中谁在长坂坡喝退曹军？ 张飞 关羽 赵云 马超`.split('\n').map(x=>x.split(' '))
+let city='上海',stats={},mode,code,deck,n,timer,deadline,answers,first,pass,goal
+try{stats=JSON.parse(localStorage.arena5||'{}')}catch{}
+const btn=(t,f,c='')=>'<button class="'+c+'" onclick="'+f+'">'+t+'</button>',back=()=>btn('返回大厅','home()','link')
+function view(s){clearInterval(timer);app.innerHTML='<header><span>⚡ 五题擂台</span><small>城市知识赛</small></header>'+s;scrollTo(0,0)}
+function home(){let [games=0,hits=0]=stats[city]||[];view(`<div class=row><h1>五题<br><strong>定胜负！</strong></h1><svg viewBox="0 0 150 158"><circle cx="75" cy="76" r="71" fill="#274970"/><path d="M40 36H11Q12 90 60 81M110 36H139Q138 90 90 81" fill="none" stroke="#ffac39" stroke-width="10"/><path fill="#ffd458" d="M30 18H120Q120 93 83 99V119H107V133H43V119H67V99Q30 93 30 18"/><path fill="#ee9036" d="M75 35L82 49 99 51 86 63 90 79 75 71 60 79 64 63 51 51 68 49"/><path stroke="#fff5bd" stroke-width="6" d="M41 27H108"/><path fill="#65e4c4" d="M13 5l6 12 12 5-12 4-6 12-4-12-9-4 9-5M126 96l6 12 12 5-12 4-6 12-4-12-9-4 9-5"/></svg></div>
+<p>每题 15 秒，答对得 1 分。谁能连中五题？</p>
+<article class=row>你的城市队<select onchange="city=this.value;home()">${'上海 北京 广州 深圳 成都 杭州 重庆 武汉 南京 苏州 西安 长沙 天津 青岛 郑州 福州 济南 昆明 合肥 南昌 南宁 厦门 哈尔滨 沈阳 大连 太原 贵阳 兰州 海口 长春 石家庄 乌鲁木齐 西宁 拉萨 呼和浩特 银川 香港 澳门 台北 其他'.split(' ').map(x=>'<option '+(city==x?'selected':'')+'>'+x+'</option>').join('')}</select></article>`+btn('⚡　快速开局 · 对战电脑','start(0)')+btn('双人轮流玩','start(1)','alt')+btn('好友挑战码','invite()','alt')+'<article><b>'+city+'队 · 本机战绩</b><p>'+games+' 局　｜　累计答对 '+hits+' 题　｜　正确率 '+(games?Math.round(hits/games*20):0)+'%</p></article>')}
+function invite(){view('<h2>隔空打擂</h2><p>先答五题，把结算页的挑战码发给朋友。对方输入后，挑战同一套题和你的成绩。</p>'+btn('发起挑战','start(2)')+'<article><input id="pin" placeholder="六位数字" maxlength="6" inputmode="numeric">'+btn('接受挑战','join()','alt')+'<small id="msg"></small></article>'+back())}
+function join(){let v=pin.value.trim();if(/^[1-9][0-9]{4}[0-5]$/.test(v))start(3,+v.slice(0,5),+v[5]);else msg.textContent='请检查六位挑战码'}
+function start(m,c=Math.floor(Math.random()*90000)+10000,g=0){mode=m;code=c;goal=g;let seed=c;function mix(a){for(let j=a.length-1;j>0;j--){seed=seed*16807%2147483647;let k=seed%(j+1);[a[j],a[k]]=[a[k],a[j]]}return a}deck=mix(bank.slice()).slice(0,5).map(q=>[q,mix(q.slice(1))]);pass=0;first=[];reset()}
+function reset(){n=0;answers=[];ask()}
+const score=a=>a.filter((x,j)=>x===deck[j][0][1]).length
+function ask(){let [q,opts]=deck[n];view('<div class=row><b>'+(mode===1?'玩家 '+(pass+1):city+'队')+' · '+score(answers)+' 分</b><strong id="sec">15 秒</strong></div><i><u id="bar" style="width:100%"></u></i><h2>'+(n+1)+'/5　'+q[0]+'</h2>'+opts.map((x,j)=>btn('ABCD'[j]+'　'+x,'pick('+j+')','alt opt')).join('')+'<div id="next"></div>'+back());deadline=Date.now()+15000;timer=setInterval(()=>{let t=deadline-Date.now();if(t<=0)return pick(-1);sec.textContent=Math.ceil(t/1000)+' 秒';bar.style.width=t/150+'%'},100)}
+function pick(j){if(answers.length>n)return;clearInterval(timer);if(Date.now()>=deadline)j=-1;let [q,o]=deck[n];answers.push(o[j]);if(mode===0)first.push(Math.random()<.68?q[1]:q[2]);document.querySelectorAll('.opt').forEach((b,i)=>{b.disabled=true;if(mode!==1)b.className+=' '+(o[i]==q[1]?'yes':i===j?'no':'')});next.innerHTML='<p>'+(mode===1?'已记录，双方答完后公布答案':(j<0?'超时了':o[j]==q[1]?'答对了！':'正确答案 · '+q[1])+(mode===0?'　电脑 '+score(first)+' 分':''))+'</p>'+btn(n<4?'下一题 →':mode===1&&!pass?'交给玩家 2':'查看战报','advance()')}
+function advance(){if(++n<5)return ask();if(mode===1&&!pass){pass=1;first=answers;return view('<h2>请把手机交给玩家 2</h2><p>同样的五道题，准备好再开始。</p>'+btn('开始答题','reset()'))}
+let a=mode===1?score(first):score(answers),b=mode===1?score(answers):mode===3?goal:score(first),[g=0,h=0]=stats[city]||[];stats[city]=[g+1,h+a];try{localStorage.arena5=JSON.stringify(stats)}catch{}
+let v=''+code+a;view('<small>本局战报 · '+city+'队</small><h1>'+(mode===2?'挑战已生成':a===b?'平分秋色':mode===1?'玩家 '+(a>b?1:2)+' 获胜':a>b?'你赢了！':'再接再厉')+'</h1><h2>'+(mode===1?'玩家 1':'你')+'　'+a+(mode===2?' / 5':' : '+b+'　'+['电脑','玩家 2','','好友'][mode])+'</h2><article>好友挑战码　<strong>'+v+'</strong><p>好友进入「好友挑战码」后输入这六位数字，即可挑战'+(mode===1?'玩家 1':'你')+'的成绩。</p>'+btn('复制挑战码','copyCode(this,'+v+')','alt')+'</article><details><summary>查看五题答案</summary>'+deck.map(([q],i)=>'<p>'+q[0]+'<br><strong>'+q[1]+'</strong> · '+(mode===1?'玩家 1 选 '+(first[i]||'超时')+'，玩家 2':'你')+'选 '+(answers[i]||'超时')+'</p>').join('')+'</details>'+btn('再来一局','start('+ (mode===3?2:mode)+')')+back())}
+async function copyCode(el,v){try{await navigator.clipboard.writeText(String(v));el.textContent='已复制'}catch{prompt('请复制挑战码',v)}}
+home()</script></html>
